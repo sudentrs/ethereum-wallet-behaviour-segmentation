@@ -1,16 +1,9 @@
-# Source Code
+# Data preparation utilities
 
-The scripts in this folder are organized by analysis stage.
+`data_preparation/` contains the transfer-to-wallet-day preparation utilities.
+`features/` contains the wallet-level feature aggregation used before filtering
+to the paper cohort. `validation/historical_monthly_code_check.py` supplies the
+RPC helper used by the year-end scanner.
 
-This is a curated copy of the final project pipeline, not a complete dump of every exploratory script in the original workspace.
-
-Read `../docs/PIPELINE.md` before running scripts.
-
-Many scripts were originally written during active exploration and may still assume local input paths.
-
-Before rerunning:
-
-1. Place required data under `data/` or update script paths.
-2. Install dependencies from `requirements.txt`.
-3. Run scripts stage by stage rather than all at once.
-
+The current analysis entry points are under `scripts/`. See
+`docs/REPRODUCE_CURRENT_VALIDATION.md` for their inputs and execution order.

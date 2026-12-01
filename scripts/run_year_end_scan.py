@@ -185,7 +185,7 @@ def main():
     try:
         if not db.execute("SELECT value FROM metadata WHERE key='population_ready'").fetchone():
             raise SystemExit("Population initialization is incomplete.")
-        with (ROOT / "results_v3/historical_exclusion_audit_results/month_end_blocks.csv").open(newline="") as stream:
+        with (ROOT / "results/year_end_2022_full_cohort/month_end_blocks.csv").open(newline="") as stream:
             pin = next(row for row in csv.DictReader(stream) if row["month"] == "2022-12")
         pin_identity = json.dumps({"block_number": int(pin["block_number"]), "block_hash": pin["block_hash"]}, sort_keys=True)
         old = db.execute("SELECT value FROM metadata WHERE key='year_end_scan_pin'").fetchone()

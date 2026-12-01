@@ -67,7 +67,7 @@ class BatchClient:
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--report-dir", default="results_v3/year_end_2022_rpc_benchmark")
+    parser.add_argument("--report-dir", default="results/year_end_2022_rpc_benchmark")
     parser.add_argument("--profiles", nargs="+", default=["20:1", "50:2", "100:2"],
                         help="Batch-size:worker-count pairs; at most three profiles")
     args = parser.parse_args()
@@ -83,7 +83,7 @@ def main():
     registry = ROOT / "data/interim/historical_wallet_cohort_v1/registry.sqlite"
     if not registry.exists():
         raise SystemExit("Prepare the population registry first")
-    pins = pd.read_csv(ROOT / "results_v3/historical_exclusion_audit_results/month_end_blocks.csv")
+    pins = pd.read_csv(ROOT / "results/year_end_2022_full_cohort/month_end_blocks.csv")
     pin = pins.loc[pins.month.eq("2022-12")].iloc[0]
     rpc = RPC(rpc_url(), 0)
     if rpc.call("eth_chainId", []) != "0x1":

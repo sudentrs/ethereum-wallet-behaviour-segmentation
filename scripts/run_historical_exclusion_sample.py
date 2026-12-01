@@ -67,7 +67,7 @@ def summarize(sample, cache, output):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--design-dir", default="results_v3/historical_exclusion_audit_design")
+    parser.add_argument("--design-dir", default="results/historical_exclusion_audit_design")
     parser.add_argument("--output-dir", default="data/interim/historical_exclusion_probability_audit")
     parser.add_argument("--env-file", type=Path)
     parser.add_argument("--execute", action="store_true")

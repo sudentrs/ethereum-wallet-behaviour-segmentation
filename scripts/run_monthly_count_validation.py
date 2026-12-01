@@ -25,7 +25,7 @@ from threadpoolctl import threadpool_limits
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
-from run_temporal_validation_v2 import holm, return_null, transition_stats
+from temporal_statistics import holm, return_null, transition_stats
 
 MONTHS = [f"2022{m:02d}" for m in range(1, 13)]
 FEATURES = ["tx_per_calendar_day", "active_day_fraction", "tx_per_active_day",
@@ -131,8 +131,8 @@ def transform(frame):
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--data-dir", type=Path, required=True)
-    p.add_argument("--cohort", type=Path, default=ROOT / "results_v3/year_end_2022_full_cohort/cohort_members.csv.gz")
-    p.add_argument("--out-dir", type=Path, default=ROOT / "results_v3/monthly_count_validation")
+    p.add_argument("--cohort", type=Path, default=ROOT / "results/year_end_2022_full_cohort/cohort_members.csv.gz")
+    p.add_argument("--out-dir", type=Path, default=ROOT / "results/monthly_count_validation")
     p.add_argument("--permutations", type=int, default=999)
     p.add_argument("--seed", type=int, default=492)
     p.add_argument("--sample-per-month", type=int, default=20000)

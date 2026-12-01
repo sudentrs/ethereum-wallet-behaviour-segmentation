@@ -2,7 +2,7 @@ import hashlib
 import tempfile
 import unittest
 from pathlib import Path
-from scripts.build_extended_manuscript import validate_inputs
+from scripts.verify_paper import validate_inputs
 
 
 class ManuscriptInputTests(unittest.TestCase):

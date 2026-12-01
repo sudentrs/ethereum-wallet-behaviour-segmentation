@@ -35,7 +35,7 @@ def population_interval(N, n, x, tail):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--input-dir", default="data/interim/historical_exclusion_probability_audit")
-    parser.add_argument("--output-dir", default="results_v3/historical_exclusion_audit_results")
+    parser.add_argument("--output-dir", default="results/historical_exclusion_audit_results")
     parser.add_argument("--origination-dir", default="data/interim/historical_exclusion_probability_origination")
     args = parser.parse_args()
     source = ROOT / args.input_dir

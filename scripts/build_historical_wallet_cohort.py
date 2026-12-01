@@ -107,7 +107,7 @@ def initialize(db, design, design_path):
 
 
 def import_evidence(db, pins):
-    cache_path = ROOT / "results_v3/historical_exclusion_audit_results/address_month_cache.csv"
+    cache_path = ROOT / "results/historical_exclusion_audit_results/address_month_cache.csv"
     with db:
         for item in pd.read_csv(cache_path).itertuples(index=False):
             month = int(item.month.split("-")[1])
@@ -171,7 +171,7 @@ def export_status(db, version, report, pin_path, rpc_queries):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--version-dir", default="data/interim/historical_wallet_cohort_v1")
-    parser.add_argument("--report-dir", default="results_v3/historical_wallet_cohort_v1")
+    parser.add_argument("--report-dir", default="results/historical_wallet_cohort_v1")
     parser.add_argument("--execute", action="store_true")
     parser.add_argument("--max-code-queries", type=int, default=1000)
     parser.add_argument("--env-file", type=Path)
@@ -180,8 +180,8 @@ def main():
         parser.error("max-code-queries must be positive")
     version, report = ROOT / args.version_dir, ROOT / args.report_dir
     version.mkdir(parents=True, exist_ok=True)
-    design_path = ROOT / "results_v3/historical_exclusion_audit_design/design.json"
-    pin_path = ROOT / "results_v3/historical_exclusion_audit_results/month_end_blocks.csv"
+    design_path = ROOT / "results/historical_exclusion_audit_design/design.json"
+    pin_path = ROOT / "results/year_end_2022_full_cohort/month_end_blocks.csv"
     pins = pd.read_csv(pin_path)
     if pins.month.tolist() != [f"2022-{m:02d}" for m in range(1, 13)]:
         raise ValueError("Invalid pinned months")

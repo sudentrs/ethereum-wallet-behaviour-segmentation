@@ -17,7 +17,7 @@ import joblib
 from scripts.apply_network_holm_correction import holm
 
 ROOT=Path(__file__).resolve().parents[1]
-BASE=ROOT/'results_v3/year_end_2022_count_cohort'
+BASE=ROOT/'results/year_end_2022_count_cohort'
 
 
 def digest(path):

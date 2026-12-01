@@ -23,7 +23,7 @@ from sklearn.metrics import adjusted_rand_score, normalized_mutual_info_score, r
 from threadpoolctl import threadpool_limits
 
 ROOT=Path(__file__).resolve().parents[1]
-BASE=ROOT/'results_v3/year_end_2022_count_cohort'
+BASE=ROOT/'results/year_end_2022_count_cohort'
 OUT=BASE/'referee_extension'
 DATA=ROOT/'data/interim/year_end_2022_count_cohort'
 MONTHLY=ROOT/'data/interim/year_end_2022_monthly_k3_validated_ordered'
@@ -108,7 +108,7 @@ def annual(replicates=30):
         groups=groups),[path,DATA/'annual_fits_reproduced/k3_seed492_labels.npy'])
 
 def participation():
-    cohort=pd.read_csv(ROOT/'results_v3/year_end_2022_full_cohort/cohort_members.csv.gz',dtype=str).wallet
+    cohort=pd.read_csv(ROOT/'results/year_end_2022_full_cohort/cohort_members.csv.gz',dtype=str).wallet
     index=pd.Index(cohort.str.lower().str.removeprefix('0x')); n=len(index)
     if not index.is_unique:raise ValueError('duplicate cohort')
     with np.load(MONTHLY/'monthly_states.npz') as z: states={k:z[f'k{k}'] for k in range(2,7)}
@@ -211,7 +211,7 @@ def participation():
         supervised_fit_pairs='Jan-Feb through May-Jun',evaluation_pairs='Jul-Aug through Nov-Dec',
         training_rows=len(training),uncertainty='200 paired wallet-level Poisson bootstrap replicates; conditional on fitted models',
         limitation='Retrospective year-end cohort, same year, observed ERC20 activity only; unseen subgroup excludes supervised sample, not necessarily state-fit sample'),
-        [MONTHLY/'monthly_states.npz',ROOT/'results_v3/year_end_2022_full_cohort/cohort_members.csv.gz'])
+        [MONTHLY/'monthly_states.npz',ROOT/'results/year_end_2022_full_cohort/cohort_members.csv.gz'])
 
 def spectral():
     def metrics(x):

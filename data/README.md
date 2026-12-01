@@ -1,38 +1,15 @@
-# Data Directory
+# Input data
 
-Large raw and intermediate data files are intentionally not included in GitHub.
+The source dataset is [ERC-20 Trading 2022](https://doi.org/10.7910/DVN/5P82QC).
+Raw monthly transfer files and large derived feature/model matrices remain
+outside Git. Their recorded hashes are in the analysis manifests.
 
-The original local workspace contains raw monthly Ethereum transaction files and generated wallet-level datasets.
+The frozen year-end membership is included at
+`results/year_end_2022_full_cohort/cohort_members.csv.gz`.
 
-## Expected Data Types
-
-Raw/input data:
-
-- Monthly `.tsv` or `.tsv.gz` Ethereum transaction files.
-- Daily wallet activity files.
-- Wallet cluster-label CSV files.
-
-Intermediate/generated data:
-
-- Wallet-level feature CSVs.
-- Robust-scaled feature CSVs.
-- Cluster-label CSVs.
-- Monthly wallet-state CSVs.
-- Large network intermediate files.
-
-## Why These Files Are Excluded
-
-They are too large for normal GitHub usage and may be regenerated from the original data pipeline.
-
-Use `.gitignore` to keep these out of the repository.
-
-## Local Paths Used In The Original Workspace
-
-The original workspace used paths such as:
-
-- `dataverse_files/`
-- `clustering/YYYYMM/`
-- `paper_process_outputs/`
-
-If rerunning from this curated repo, either recreate those folders locally or update script arguments/paths.
-
+The analysis programs accept monthly transfer files, prepared wallet-day
+count tables and the candidate-wallet feature table described in
+`docs/REPRODUCE_CURRENT_VALIDATION.md`. Utilities under `src/data_preparation/`
+and `src/features/` document preparation of the supplied derived tables.
+Preparation of those tables and the cohort-conditioned analyses are distinct
+steps; preserve the input hashes when reproducing the reported results.

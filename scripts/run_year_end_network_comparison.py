@@ -150,7 +150,7 @@ def main():
     args.out_dir.mkdir(parents=True,exist_ok=True)
     args.cache_dir.mkdir(parents=True,exist_ok=True)
     wallets = pd.read_csv(args.wallet_source,usecols=['wallet'],dtype=str).wallet.str.lower().str.removeprefix('0x')
-    cohort = pd.read_csv(ROOT/'results_v3/year_end_2022_full_cohort/cohort_members.csv.gz',dtype=str).wallet
+    cohort = pd.read_csv(ROOT/'results/year_end_2022_full_cohort/cohort_members.csv.gz',dtype=str).wallet
     if wallets.duplicated().any() or set(wallets)!=set(cohort):
         raise ValueError('Wallet source must contain precisely the corrected cohort')
     label_arrays, label_manifest = [], []
@@ -162,9 +162,9 @@ def main():
         label_arrays.append(a.astype(np.int8))
         label_manifest.append(dict(k=k,seed=seed,path=str(path),sha256=sha256(path)))
     labels=np.stack(label_arrays)
-    archived_path=ROOT/'results_v3/year_end_2022_count_cohort/annual/archived_pre_validation/annual_artifact_manifest.json'
+    archived_path=ROOT/'results/year_end_2022_count_cohort/annual/archived_pre_validation/annual_artifact_manifest.json'
     if not archived_path.exists():
-        archived_path=ROOT/'results_v3/year_end_2022_count_cohort/annual/annual_artifact_manifest.json'
+        archived_path=ROOT/'results/year_end_2022_count_cohort/annual/annual_artifact_manifest.json'
     archived=json.loads(archived_path.read_text())
     expected={(r['k'],r['seed']):r['labels_sha256'] for r in archived['runs']}
     for item in label_manifest:

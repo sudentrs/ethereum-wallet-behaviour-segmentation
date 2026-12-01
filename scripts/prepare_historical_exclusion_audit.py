@@ -52,7 +52,7 @@ def sha256(path):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--output-dir", default="results_v3/historical_exclusion_audit_design")
+    parser.add_argument("--output-dir", default="results/historical_exclusion_audit_design")
     parser.add_argument("--per-stratum", type=int, default=200)
     parser.add_argument("--seed", type=int, default=20221020)
     args = parser.parse_args()

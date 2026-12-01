@@ -341,10 +341,10 @@ def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('--daily',type=Path,default=ROOT/'tsv and wallet daily/wallet daily clean')
     p.add_argument('--wallet-source',type=Path,default=ROOT/'data/interim/year_end_2022_count_cohort/wallet_count_activity_features.csv')
-    p.add_argument('--cohort',type=Path,default=ROOT/'results_v3/year_end_2022_full_cohort/cohort_members.csv.gz')
+    p.add_argument('--cohort',type=Path,default=ROOT/'results/year_end_2022_full_cohort/cohort_members.csv.gz')
     p.add_argument('--annual',type=Path,default=ROOT/'data/interim/year_end_2022_count_cohort/annual_fits_reproduced')
     p.add_argument('--cache',type=Path,default=ROOT/'data/interim/year_end_2022_signals')
-    p.add_argument('--out',type=Path,default=ROOT/'results_v3/year_end_2022_count_cohort/signals')
+    p.add_argument('--out',type=Path,default=ROOT/'results/year_end_2022_count_cohort/signals')
     p.add_argument('--seed',type=int,default=492)
     p.add_argument('--fit-sample',type=int,default=100000)
     p.add_argument('--eval-sample',type=int,default=3000)
@@ -352,7 +352,7 @@ def main():
     p.add_argument('--permutations',type=int,default=999)
     args=p.parse_args()
     args.cache.mkdir(parents=True,exist_ok=True); args.out.mkdir(parents=True,exist_ok=True)
-    status=ROOT/'results_v3/year_end_2022_full_cohort/status.json'
+    status=ROOT/'results/year_end_2022_full_cohort/status.json'
     assert json.loads(status.read_text())['included']==2508997
     wallets=pd.read_csv(args.wallet_source,usecols=['wallet'],dtype=str).wallet.str.lower().str.removeprefix('0x')
     members=pd.read_csv(args.cohort,dtype=str)

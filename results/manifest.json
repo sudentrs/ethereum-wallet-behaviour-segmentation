@@ -1,0 +1,722 @@
+{
+  "release": "tcss-submission-2026-12-02",
+  "analysis_release": "tcss-submission-2026-11-22-v2",
+  "files": {
+    "results/year_end_2022_count_cohort/annual/annual_artifact_manifest.json": {
+      "bytes": 5277,
+      "sha256": "8ffbfe47c1b1fc938c1ffcf7907445f146254d5105ea3880561aa1ad08aecde8"
+    },
+    "results/year_end_2022_count_cohort/annual/annual_cluster_sizes.csv": {
+      "bytes": 2193,
+      "sha256": "a3a03eda506aa3eadaffd7c4b48a1cb8ca0a55a8771752c3bfc3556f523555a7"
+    },
+    "results/year_end_2022_count_cohort/annual/annual_fit_runs.csv": {
+      "bytes": 2181,
+      "sha256": "24c59a74e2dcf422e87205f0ef2dcf886d15f6ee623fbc936d40940a287387ed"
+    },
+    "results/year_end_2022_count_cohort/annual/annual_reproduction_audit.json": {
+      "bytes": 4458,
+      "sha256": "0aabd13c5f04b3613c00fde09723ac066fd97bdae744a4b0251d2e6f53adc786"
+    },
+    "results/year_end_2022_count_cohort/annual/annual_seed_stability.csv": {
+      "bytes": 1183,
+      "sha256": "a13c4d65f76a841dbd4c697d7927c2a07b22924522c7ea759f41c9e52291b5ec"
+    },
+    "results/year_end_2022_count_cohort/annual/feature_input_audit.json": {
+      "bytes": 520,
+      "sha256": "437bbe038a9531353962bb794b0f81614cd13b0733ed0d39aa7e941ca0e9f401"
+    },
+    "results/year_end_2022_count_cohort/annual/k3_feature_holdout_manifest.json": {
+      "bytes": 1696,
+      "sha256": "c3fd4038e427dd545d5ce88e262881f84645cae81dceb24fa2d6df277571d9ef"
+    },
+    "results/year_end_2022_count_cohort/annual/k3_feature_holdout_sensitivity.csv": {
+      "bytes": 357,
+      "sha256": "b70c8e0f2baccf022ff2f374fd4c55fee2106f4685f929e0a882f8d673a80482"
+    },
+    "results/year_end_2022_count_cohort/annual/profiles_k3/annual_exact_raw_profiles_seed492_k3.csv": {
+      "bytes": 3079,
+      "sha256": "a1e7e4723dd2568d5f85a56d8f95a729abc24deef611722a527e04e8d50eede5"
+    },
+    "results/year_end_2022_count_cohort/cohort_feature_manifest.json": {
+      "bytes": 1326,
+      "sha256": "c01cb20a69f730d1a3e11d1b2733cefb1d8517f22eae2a8399df259e4936ec47"
+    },
+    "results/year_end_2022_count_cohort/count_activity_scaling_manifest_npy.json": {
+      "bytes": 1098,
+      "sha256": "9ca055371d64d84cd67661c27d1b9dfe3cb52f58001a927210daa0e65f2fc2ee"
+    },
+    "results/year_end_2022_count_cohort/count_activity_scaling_stats_npy.csv": {
+      "bytes": 1612,
+      "sha256": "bb7f3390e52bf41d562fbde5fdeef055c49a6d997768f4b4cd152665585e2276"
+    },
+    "results/year_end_2022_count_cohort/monthly_k2_k6/comparison_summary.csv": {
+      "bytes": 983,
+      "sha256": "fd11fc91db09a20c7bdb0f0ac0f4bee7e32c6a1b648ed5d00a389323b04ea2a3"
+    },
+    "results/year_end_2022_count_cohort/monthly_k2_k6/heldout_entropy.csv": {
+      "bytes": 362,
+      "sha256": "f0446624006f87c76a4248d9a10fb358e1ba85592c33d422c323b8995f9b757e"
+    },
+    "results/year_end_2022_count_cohort/monthly_k2_k6/heldout_persistence.csv": {
+      "bytes": 2090,
+      "sha256": "05bf4d5c2ffd7aae427f739771f50b0f49ddac509824fa02fa108bd241ac4f28"
+    },
+    "results/year_end_2022_count_cohort/monthly_k2_k6/heldout_two_step_returns.csv": {
+      "bytes": 1798,
+      "sha256": "df5b57e39def3246a879f850aa98e02fd8728e6e96eee0eb9f86294bfc34ba77"
+    },
+    "results/year_end_2022_count_cohort/monthly_k2_k6/k2_heldout_transition_matrix.csv": {
+      "bytes": 82,
+      "sha256": "b502328e042d51365bae0bb0eecf248dcf47056e7f0c183a99187b3809d3ad2f"
+    },
+    "results/year_end_2022_count_cohort/monthly_k2_k6/k2_heldout_transition_matrix.pdf": {
+      "bytes": 15598,
+      "sha256": "abdaeb32340a0653d5f065299312e971f9174ade1daa51e4d7668d42beec14dd"
+    },
+    "results/year_end_2022_count_cohort/monthly_k2_k6/k3_heldout_transition_matrix.csv": {
+      "bytes": 187,
+      "sha256": "17d72de0cc22bae5367da29de902b886a32e2ff19094bc6fec34a3f1ba6c1ef7"
+    },
+    "results/year_end_2022_count_cohort/monthly_k2_k6/k3_heldout_transition_matrix.pdf": {
+      "bytes": 16489,
+      "sha256": "91637198d21275a8232816d0c600977331e2dbf30e2dfdb0adf727bd07c9ef24"
+    },
+    "results/year_end_2022_count_cohort/monthly_k2_k6/k4_heldout_transition_matrix.csv": {
+      "bytes": 328,
+      "sha256": "371d4f5460b5356348c745b9fc5700213f9f6b3f52b3ee1885d2d68d95fd3188"
+    },
+    "results/year_end_2022_count_cohort/monthly_k2_k6/k4_heldout_transition_matrix.pdf": {
+      "bytes": 16596,
+      "sha256": "11a5772e9f402045744bc683cdee00867930bc964e2536965a9ffb337356f052"
+    },
+    "results/year_end_2022_count_cohort/monthly_k2_k6/k5_heldout_transition_matrix.csv": {
+      "bytes": 511,
+      "sha256": "ecea0c4e00c950b460216a179f459dfdbebdfdd2d6fd946aa4b977996c508575"
+    },
+    "results/year_end_2022_count_cohort/monthly_k2_k6/k5_heldout_transition_matrix.pdf": {
+      "bytes": 16932,
+      "sha256": "d0232356565dcf3b4e52865f4b483838d95f4c2c4ae64c41bb10e0557f1da972"
+    },
+    "results/year_end_2022_count_cohort/monthly_k2_k6/k6_heldout_transition_matrix.csv": {
+      "bytes": 737,
+      "sha256": "b0975fd317147d84adf5428e7e1a915ba0b2af50b110b49c9764aa67680d6174"
+    },
+    "results/year_end_2022_count_cohort/monthly_k2_k6/k6_heldout_transition_matrix.pdf": {
+      "bytes": 17132,
+      "sha256": "a46cd97eb472c0c841bd9826971380aea2ad6d848018ec3ef204839983882900"
+    },
+    "results/year_end_2022_count_cohort/monthly_k2_k6/manifest.json": {
+      "bytes": 9565,
+      "sha256": "e277a1e073798ca0efdf771ac23219d7ee2b198199896811b4e888496cc71cac"
+    },
+    "results/year_end_2022_count_cohort/monthly_k2_k6/monthly_coverage.csv": {
+      "bytes": 409,
+      "sha256": "3eddaa8160b87838afa4629d6cc8421893c72eda6c63cd198e2737aa4e6b6f20"
+    },
+    "results/year_end_2022_count_cohort/monthly_k2_k6/monthly_resolution_comparison.pdf": {
+      "bytes": 17388,
+      "sha256": "3605a6ba6f319e05b052af005b856d121192aefc67135f9bfa9240da501f2b4e"
+    },
+    "results/year_end_2022_count_cohort/monthly_k2_k6/monthly_resolution_comparison.png": {
+      "bytes": 138452,
+      "sha256": "ca2377062d2aab4c8f3a99420227cb5c1e9aa76d40338d5fd44d706f31005232"
+    },
+    "results/year_end_2022_count_cohort/monthly_k2_k6/monthly_role_profiles.csv": {
+      "bytes": 25109,
+      "sha256": "e018a9da3efdec9edf38415891e2f6c6c3fe7b6790f9c3b53cd3614ba75fd3a3"
+    },
+    "results/year_end_2022_count_cohort/network_comparison/202201_k2_seed492_adjacency.csv": {
+      "bytes": 41,
+      "sha256": "78d4712443b3da3626a5cece860d948546d2faa24b124c3ece689d3d15ab075e"
+    },
+    "results/year_end_2022_count_cohort/network_comparison/202201_k3_seed492_adjacency.csv": {
+      "bytes": 74,
+      "sha256": "22577ff73e94e822928982128449bb104f668f60692d80009955435e5c93afe9"
+    },
+    "results/year_end_2022_count_cohort/network_comparison/202201_k3_seed493_adjacency.csv": {
+      "bytes": 74,
+      "sha256": "5c5bd97ddf8ea020e5f4b8175be5eaac9d408c97590629d255895b19796c876c"
+    },
+    "results/year_end_2022_count_cohort/network_comparison/202201_k3_seed494_adjacency.csv": {
+      "bytes": 74,
+      "sha256": "b78c8e489f29f079f94bbb094eca25be556d611d85107d8ac36a474739c5d24d"
+    },
+    "results/year_end_2022_count_cohort/network_comparison/202201_k4_seed492_adjacency.csv": {
+      "bytes": 120,
+      "sha256": "442bc9f3b862eb00d0661ab72994cf2ecfe4661592535d9563fe409e65185082"
+    },
+    "results/year_end_2022_count_cohort/network_comparison/202201_k5_seed492_adjacency.csv": {
+      "bytes": 176,
+      "sha256": "be05eea2e5d534eecefcf75c9e01780c20bb084803fd6f93f8006805be1a2f58"
+    },
+    "results/year_end_2022_count_cohort/network_comparison/202201_k6_seed492_adjacency.csv": {
+      "bytes": 243,
+      "sha256": "455344f843ff0da40497bffb2aa53048d7648f4fa873ca676b67cb656b0d252f"
+    },
+    "results/year_end_2022_count_cohort/network_comparison/202202_k2_seed492_adjacency.csv": {
+      "bytes": 41,
+      "sha256": "e7f892b680dbcfa393089bdea2d9961bba5113fd57c7d8d4a9ad8525ec22ec53"
+    },
+    "results/year_end_2022_count_cohort/network_comparison/202202_k3_seed492_adjacency.csv": {
+      "bytes": 73,
+      "sha256": "8aa6b00e369947f0420ba87ed5232145ddd55284bf6a5c9fae3ce7a4f809b645"
+    },
+    "results/year_end_2022_count_cohort/network_comparison/202202_k3_seed493_adjacency.csv": {
+      "bytes": 73,
+      "sha256": "4f6e10f32ebe4bde7706d8b3ef9c51342c02af187ab0080e4e9c98b358a73f70"
+    },
+    "results/year_end_2022_count_cohort/network_comparison/202202_k3_seed494_adjacency.csv": {
+      "bytes": 73,
+      "sha256": "ec859bfaea0cf97dfd0abadb71376e8e6e355d94cb5e6e44424cfd683b7e22c6"
+    },
+    "results/year_end_2022_count_cohort/network_comparison/202202_k4_seed492_adjacency.csv": {
+      "bytes": 118,
+      "sha256": "20431e75563197f17a199b79b45fbbcdc2d76376eaa4d8b09e2999894ca2d046"
+    },
+    "results/year_end_2022_count_cohort/network_comparison/202202_k5_seed492_adjacency.csv": {
+      "bytes": 174,
+      "sha256": "0bb52f929804615f9a4a60b6b84a6449cc6ebbf44347b2de0b1b3785d8bda598"
+    },
+    "results/year_end_2022_count_cohort/network_comparison/202202_k6_seed492_adjacency.csv": {
+      "bytes": 242,
+      "sha256": "436d0276b83be2886530fdb0f789307a2c46d71f0c395cc9730d0f9dbfcdaca1"
+    },
+    "results/year_end_2022_count_cohort/network_comparison/202203_k2_seed492_adjacency.csv": {
+      "bytes": 41,
+      "sha256": "cee158258a5b8020781b6d518bf5584264c109d8c6adf5d2b84dd1b51d60894c"
+    },
+    "results/year_end_2022_count_cohort/network_comparison/202203_k3_seed492_adjacency.csv": {
+      "bytes": 73,
+      "sha256": "3e21e4e88f547a35b6a5187787be7fffec916cc9e4bb99150ef28dccf7494c47"
+    },
+    "results/year_end_2022_count_cohort/network_comparison/202203_k3_seed493_adjacency.csv": {
+      "bytes": 74,
+      "sha256": "5e152096d687aaf636b04c27f45bca34ee78fc9a6aae633df5b508ff218ca841"
+    },
+    "results/year_end_2022_count_cohort/network_comparison/202203_k3_seed494_adjacency.csv": {
+      "bytes": 73,
+      "sha256": "141a621541064b2aa49a4e932e567e9bc43302773365fcad1ff6584ee7efaea0"
+    },
+    "results/year_end_2022_count_cohort/network_comparison/202203_k4_seed492_adjacency.csv": {
+      "bytes": 119,
+      "sha256": "c542aa99379a9acf4f6f461b17468b0051b327fc68ef559cf75cbb6c7c9ec64d"
+    },
+    "results/year_end_2022_count_cohort/network_comparison/202203_k5_seed492_adjacency.csv": {
+      "bytes": 176,
+      "sha256": "e2f3d0705c4ee78fc2869b9168c66a3cc891262145e562d78ebeae6c15fd61b4"
+    },
+    "results/year_end_2022_count_cohort/network_comparison/202203_k6_seed492_adjacency.csv": {
+      "bytes": 245,
+      "sha256": "414a003d0250264244e0d362a30ea93dd545c33e5878206dc808d990dfd96edf"
+    },
+    "results/year_end_2022_count_cohort/network_comparison/202204_k2_seed492_adjacency.csv": {
+      "bytes": 41,
+      "sha256": "295c0c55f6cbf578bcbcfc7c70c724e813cdf865808d78cf6746addcab64e335"
+    },
+    "results/year_end_2022_count_cohort/network_comparison/202204_k3_seed492_adjacency.csv": {
+      "bytes": 73,
+      "sha256": "8149c99eebc5b3fd11eb0307c99eba901dbff55b82d2434efafa0e0ca8a26d85"
+    },
+    "results/year_end_2022_count_cohort/network_comparison/202204_k3_seed493_adjacency.csv": {
+      "bytes": 73,
+      "sha256": "295ceb6040b92f94685bb04759b3112a42091d66378c8f6276a6e01b9774bdb5"
+    },
+    "results/year_end_2022_count_cohort/network_comparison/202204_k3_seed494_adjacency.csv": {
+      "bytes": 72,
+      "sha256": "a9a3894bdf710029ed35a753f1793ede773bb502948d62ca6b9d444c8c5fc888"
+    },
+    "results/year_end_2022_count_cohort/network_comparison/202204_k4_seed492_adjacency.csv": {
+      "bytes": 119,
+      "sha256": "7db565aa3d78766c350c3b3bbaeefaea4162ffa328c2fca606334ba4b74ab0bc"
+    },
+    "results/year_end_2022_count_cohort/network_comparison/202204_k5_seed492_adjacency.csv": {
+      "bytes": 175,
+      "sha256": "74543c5da1da3e8894c2154ccc4cb8b9f4a7e3118f546a5d4f91dc2c940492e7"
+    },
+    "results/year_end_2022_count_cohort/network_comparison/202204_k6_seed492_adjacency.csv": {
+      "bytes": 243,
+      "sha256": "b318d3c54d8624697dfa5c595f1c0bf82a4cd811ceb3e21ae960f3d154438961"
+    },
+    "results/year_end_2022_count_cohort/network_comparison/202205_k2_seed492_adjacency.csv": {
+      "bytes": 41,
+      "sha256": "4336938c614a1fe537bc066643d52f46a1cf3ed089996f79b5eeefb11efef683"
+    },
+    "results/year_end_2022_count_cohort/network_comparison/202205_k3_seed492_adjacency.csv": {
+      "bytes": 73,
+      "sha256": "02b5548e217f9b5d49d42b923f418e3a28a8307e183afa649ad8e1d90626667e"
+    },
+    "results/year_end_2022_count_cohort/network_comparison/202205_k3_seed493_adjacency.csv": {
+      "bytes": 74,
+      "sha256": "c618af65fa85bfd96fb08e7763ecef3114670a05020ed29bdfc00c7a9509b6f7"
+    },
+    "results/year_end_2022_count_cohort/network_comparison/202205_k3_seed494_adjacency.csv": {
+      "bytes": 73,
+      "sha256": "fdeb859f796abe534e14fbc08ba24b2db18928b6b7511aa4eeb50262aa8decf9"
+    },
+    "results/year_end_2022_count_cohort/network_comparison/202205_k4_seed492_adjacency.csv": {
+      "bytes": 119,
+      "sha256": "539e6e51dcd9dcef06e7c4b0d75f498b23d6b646c62ab628d646c7a89efecc40"
+    },
+    "results/year_end_2022_count_cohort/network_comparison/202205_k5_seed492_adjacency.csv": {
+      "bytes": 175,
+      "sha256": "297bc824c68ae0f088fec177fc28caf7422093b17be0849791f61382a6913e64"
+    },
+    "results/year_end_2022_count_cohort/network_comparison/202205_k6_seed492_adjacency.csv": {
+      "bytes": 244,
+      "sha256": "5502bf9494af276bd2c21cb7d158df7261017d9255cd6f1485ad67ce048ee131"
+    },
+    "results/year_end_2022_count_cohort/network_comparison/202206_k2_seed492_adjacency.csv": {
+      "bytes": 41,
+      "sha256": "9b7114b5acfc998e216983189314bc30cb48f3e2f759fc45821993f82b51c901"
+    },
+    "results/year_end_2022_count_cohort/network_comparison/202206_k3_seed492_adjacency.csv": {
+      "bytes": 73,
+      "sha256": "77cee5370fc1d64bda50dc1d1adc9315f426b9c892239f64861ac51b091c606f"
+    },
+    "results/year_end_2022_count_cohort/network_comparison/202206_k3_seed493_adjacency.csv": {
+      "bytes": 73,
+      "sha256": "2cfe3ee35888604e2fee649983e86bd638798b0e0cd375f6f7b9ae4ab3ee0cec"
+    },
+    "results/year_end_2022_count_cohort/network_comparison/202206_k3_seed494_adjacency.csv": {
+      "bytes": 73,
+      "sha256": "1442fc9f2b26fa423b73a50dfe33547434480e4f0c578eaca7b56205aaddee5f"
+    },
+    "results/year_end_2022_count_cohort/network_comparison/202206_k4_seed492_adjacency.csv": {
+      "bytes": 119,
+      "sha256": "896094a04ef5e8438c6765b5e559358b21d8c00452ecbfd3686a6631ac7e61f7"
+    },
+    "results/year_end_2022_count_cohort/network_comparison/202206_k5_seed492_adjacency.csv": {
+      "bytes": 174,
+      "sha256": "8f476423057bea09f7901a1f9d7067479c500e06acab1d6620dd6dbbdcc98a2e"
+    },
+    "results/year_end_2022_count_cohort/network_comparison/202206_k6_seed492_adjacency.csv": {
+      "bytes": 242,
+      "sha256": "4dc3da7b2a2dbfb10a861aa67fb4a0739297f9b766849e17781235bafdcd2bca"
+    },
+    "results/year_end_2022_count_cohort/network_comparison/202207_k2_seed492_adjacency.csv": {
+      "bytes": 41,
+      "sha256": "2d79a2ffa9064e12cc228e87248a243bab0e77b03880f92b09c443e7f20f415e"
+    },
+    "results/year_end_2022_count_cohort/network_comparison/202207_k3_seed492_adjacency.csv": {
+      "bytes": 74,
+      "sha256": "a2d789305de45e0d8e521bd13401a3d0307c8bdf41377e712db271d30332d246"
+    },
+    "results/year_end_2022_count_cohort/network_comparison/202207_k3_seed493_adjacency.csv": {
+      "bytes": 76,
+      "sha256": "b7c76a4cea485394da1cecd1e5c53492f3ada12e1126a776f58fb99c8e2233bd"
+    },
+    "results/year_end_2022_count_cohort/network_comparison/202207_k3_seed494_adjacency.csv": {
+      "bytes": 74,
+      "sha256": "bc7ca35f7b55f0a8065f853d174c5cd8597dc278714bb647e55bef7bc8ef1979"
+    },
+    "results/year_end_2022_count_cohort/network_comparison/202207_k4_seed492_adjacency.csv": {
+      "bytes": 120,
+      "sha256": "884d754edf8ffcfc598f5e08f058d29dcd98f85c03b7dc9bddb5a53a54d6e234"
+    },
+    "results/year_end_2022_count_cohort/network_comparison/202207_k5_seed492_adjacency.csv": {
+      "bytes": 179,
+      "sha256": "b8cfa8f643b01a0c8176e417fa791a220b94c3f2cb1321e36f63cfd610e7a6ab"
+    },
+    "results/year_end_2022_count_cohort/network_comparison/202207_k6_seed492_adjacency.csv": {
+      "bytes": 245,
+      "sha256": "594626670e21ca4e33fafc8e9e988f4617b39ab28f93ef2289bf3236610cdacd"
+    },
+    "results/year_end_2022_count_cohort/network_comparison/202208_k2_seed492_adjacency.csv": {
+      "bytes": 42,
+      "sha256": "cf8468eab5a2fc7f47b1eee811a844655c5f5982918d27dc3186804c239eb4b2"
+    },
+    "results/year_end_2022_count_cohort/network_comparison/202208_k3_seed492_adjacency.csv": {
+      "bytes": 78,
+      "sha256": "e25a3d63d9a71878f22c8be6bab09fba1ae76725ca99fa18b3043a755dc8d1b0"
+    },
+    "results/year_end_2022_count_cohort/network_comparison/202208_k3_seed493_adjacency.csv": {
+      "bytes": 78,
+      "sha256": "afbeeca8409cc298ef96cfff0b03ab346f2cb81a178587da83fbfb32b7757c62"
+    },
+    "results/year_end_2022_count_cohort/network_comparison/202208_k3_seed494_adjacency.csv": {
+      "bytes": 77,
+      "sha256": "d6df2fea51e2dfcb11cbaacc891a7c9567c9bb449599466c27342468e4479519"
+    },
+    "results/year_end_2022_count_cohort/network_comparison/202208_k4_seed492_adjacency.csv": {
+      "bytes": 124,
+      "sha256": "df2cb8d8be2c9c89addf4553a0d4c1971a111fbcbe2d36c456799c7c7f6f0201"
+    },
+    "results/year_end_2022_count_cohort/network_comparison/202208_k5_seed492_adjacency.csv": {
+      "bytes": 178,
+      "sha256": "403b6ca43ad6c7b9e90a6a634fe37c3341d12fcacd81adf925fd20a6b99774cd"
+    },
+    "results/year_end_2022_count_cohort/network_comparison/202208_k6_seed492_adjacency.csv": {
+      "bytes": 247,
+      "sha256": "172d9011ba66d8cc1348a88b0a7e0ffc6abc8fc1f9c514a483ad0377a659320f"
+    },
+    "results/year_end_2022_count_cohort/network_comparison/202209_k2_seed492_adjacency.csv": {
+      "bytes": 42,
+      "sha256": "bc972bcee37caa4207151bbf2a9ac245b098bbe2aa520f2bb32ff1021aa0688b"
+    },
+    "results/year_end_2022_count_cohort/network_comparison/202209_k3_seed492_adjacency.csv": {
+      "bytes": 77,
+      "sha256": "4fb5fb8e96d72e5e995d21547dd220e1fbd4de3a757200a93d9c77aacf6750f6"
+    },
+    "results/year_end_2022_count_cohort/network_comparison/202209_k3_seed493_adjacency.csv": {
+      "bytes": 78,
+      "sha256": "a7a5cdaf4edbad884a6517522899f8cf098581919ace76d3c2063651eb76d0e8"
+    },
+    "results/year_end_2022_count_cohort/network_comparison/202209_k3_seed494_adjacency.csv": {
+      "bytes": 77,
+      "sha256": "3df91759d85dea9f9c61d13fbe8e191c94ce57f50a25762ba8495c8f4ad312f5"
+    },
+    "results/year_end_2022_count_cohort/network_comparison/202209_k4_seed492_adjacency.csv": {
+      "bytes": 124,
+      "sha256": "96160eb07f25b4e6b84faac403124e0162ebc496e0d1838ee976df8dc5d19c9e"
+    },
+    "results/year_end_2022_count_cohort/network_comparison/202209_k5_seed492_adjacency.csv": {
+      "bytes": 180,
+      "sha256": "7d2932dd6e8fca937d731bd7b0da63f0aeea0b26175a452edf361edc6cb27b2a"
+    },
+    "results/year_end_2022_count_cohort/network_comparison/202209_k6_seed492_adjacency.csv": {
+      "bytes": 247,
+      "sha256": "f5c855baacea9af3c460c0da47e222392209aadf2824f7407df812e4cdddab60"
+    },
+    "results/year_end_2022_count_cohort/network_comparison/202210_k2_seed492_adjacency.csv": {
+      "bytes": 42,
+      "sha256": "34af722a9bce13639e8595cd21eb393e5a4f9ab337c16c63297ab8221b6e4ddf"
+    },
+    "results/year_end_2022_count_cohort/network_comparison/202210_k3_seed492_adjacency.csv": {
+      "bytes": 79,
+      "sha256": "2e379da49023ec47a38f0842a6f4f73e490f2b171717b8b052f1d8dc4a229e3f"
+    },
+    "results/year_end_2022_count_cohort/network_comparison/202210_k3_seed493_adjacency.csv": {
+      "bytes": 78,
+      "sha256": "28905db10922006cef4bb526971beceb32d144d5f24c0ac26aff5daf0e56078a"
+    },
+    "results/year_end_2022_count_cohort/network_comparison/202210_k3_seed494_adjacency.csv": {
+      "bytes": 78,
+      "sha256": "6173992ef825c3d5b7680d1e1b3794ab3d3047047a5caac6eb63dbb67b1ef6c3"
+    },
+    "results/year_end_2022_count_cohort/network_comparison/202210_k4_seed492_adjacency.csv": {
+      "bytes": 125,
+      "sha256": "8edbfbf6928b6522376c9980156b2db1c92c5872a3db8be2e76116176542861d"
+    },
+    "results/year_end_2022_count_cohort/network_comparison/202210_k5_seed492_adjacency.csv": {
+      "bytes": 182,
+      "sha256": "fe643487c5d6245dd69f1a03349146522e70b597836be3ffcc6e17eb4d9c94bd"
+    },
+    "results/year_end_2022_count_cohort/network_comparison/202210_k6_seed492_adjacency.csv": {
+      "bytes": 248,
+      "sha256": "6cb627528283faa32a3fc360b263683efd25464f4a2b1eae7f8a072c19356159"
+    },
+    "results/year_end_2022_count_cohort/network_comparison/202211_k2_seed492_adjacency.csv": {
+      "bytes": 42,
+      "sha256": "cf66834cd3633172a514ff691a72881b06c9cc7b2ccaf67d4fffc04a104a8a1e"
+    },
+    "results/year_end_2022_count_cohort/network_comparison/202211_k3_seed492_adjacency.csv": {
+      "bytes": 78,
+      "sha256": "e9d53c0d3eaf3902f5eb89ac59cc9087195a7f1d9808824dcce379732f3453d4"
+    },
+    "results/year_end_2022_count_cohort/network_comparison/202211_k3_seed493_adjacency.csv": {
+      "bytes": 78,
+      "sha256": "6005433e7792ca1fcf7936e49ea9ebe397f8bd39409188fd02649ff634dda4b4"
+    },
+    "results/year_end_2022_count_cohort/network_comparison/202211_k3_seed494_adjacency.csv": {
+      "bytes": 78,
+      "sha256": "959cd5850dccb897f60df947057f0023d1078c796fadda04011dea34163bb4b5"
+    },
+    "results/year_end_2022_count_cohort/network_comparison/202211_k4_seed492_adjacency.csv": {
+      "bytes": 126,
+      "sha256": "6b8ec32121c88ecd017d3d146a3c7d9a112f2d81164c881c84885db9fa7d05e7"
+    },
+    "results/year_end_2022_count_cohort/network_comparison/202211_k5_seed492_adjacency.csv": {
+      "bytes": 183,
+      "sha256": "c3f85e73692ece0e5d1a556c7c62f234bb3ed525c5366495a4c3e5aa33895904"
+    },
+    "results/year_end_2022_count_cohort/network_comparison/202211_k6_seed492_adjacency.csv": {
+      "bytes": 251,
+      "sha256": "6f08e434f6bef3df9791afe925083fd06be14f11f47573f22d74a3ccbd532f87"
+    },
+    "results/year_end_2022_count_cohort/network_comparison/202212_k2_seed492_adjacency.csv": {
+      "bytes": 41,
+      "sha256": "9653e773ed705d024a665ce308a4cd1b695f6b27eae37383f3a67b1a3f6583fa"
+    },
+    "results/year_end_2022_count_cohort/network_comparison/202212_k3_seed492_adjacency.csv": {
+      "bytes": 79,
+      "sha256": "fa17ee65bfc7e0dbfc6447f9a1813f7ddddf409ef575e7d4117159df9a8a46de"
+    },
+    "results/year_end_2022_count_cohort/network_comparison/202212_k3_seed493_adjacency.csv": {
+      "bytes": 79,
+      "sha256": "2ed883a03a87b2cde782980adae0812dd6f405a2332a6e3395e59b45af508982"
+    },
+    "results/year_end_2022_count_cohort/network_comparison/202212_k3_seed494_adjacency.csv": {
+      "bytes": 79,
+      "sha256": "c0f2331a891da60e5a5375e607ea04ad7d49d03d9ad6d6fb7a7f7444b3f08a6e"
+    },
+    "results/year_end_2022_count_cohort/network_comparison/202212_k4_seed492_adjacency.csv": {
+      "bytes": 126,
+      "sha256": "d0aa3ecff48670bfec339345acd84e2cb09b9f8caadceb165443ebe74b2148ac"
+    },
+    "results/year_end_2022_count_cohort/network_comparison/202212_k5_seed492_adjacency.csv": {
+      "bytes": 187,
+      "sha256": "fe55cd81f10d9ec89cb69f26048a7d6231926c927c164b8d1690d9e2204dd861"
+    },
+    "results/year_end_2022_count_cohort/network_comparison/202212_k6_seed492_adjacency.csv": {
+      "bytes": 256,
+      "sha256": "07fdf623718a6bdc1148b574b60ab7c7c1649dd9737f56813fed6f3899dd8680"
+    },
+    "results/year_end_2022_count_cohort/network_comparison/comparison_summary.csv": {
+      "bytes": 691,
+      "sha256": "aa6c32aec75f741aedfaceb30a6636c281f206af2a990a95fe5afe77b382084e"
+    },
+    "results/year_end_2022_count_cohort/network_comparison/manifest.json": {
+      "bytes": 6184,
+      "sha256": "2754b0e64a9c8ef7a4873d911ffc36431b6bb7c47ae86df5b199b425bdc12aed"
+    },
+    "results/year_end_2022_count_cohort/network_comparison/network_comparison.csv": {
+      "bytes": 15918,
+      "sha256": "1cefde09eafda1569cf369cbe90d087e855b9ed3c338ed68531b8ad7ef9f5d56"
+    },
+    "results/year_end_2022_count_cohort/network_comparison/network_comparison_overview.pdf": {
+      "bytes": 22024,
+      "sha256": "53e839fe24c6fc366300ee7f401ca036e888dc80155f89e5e927dd4120caf984"
+    },
+    "results/year_end_2022_count_cohort/network_comparison/network_comparison_overview.png": {
+      "bytes": 210156,
+      "sha256": "f8abc1c41f44de586e90cd0e1003cf842e2b9385d503f926a98f0236e6f04cd9"
+    },
+    "results/year_end_2022_count_cohort/network_comparison/summary_partial.csv": {
+      "bytes": 14485,
+      "sha256": "98cdceecea80795cdd4e4642576cccd2cfaaae04d0641776593b12cf0dbeddca"
+    },
+    "results/year_end_2022_count_cohort/referee_extension/annual_algorithms.csv": {
+      "bytes": 3051,
+      "sha256": "618ea282a65c499d89595a970cf8768ef9c6f59245469108b9f9a308c6dd9442"
+    },
+    "results/year_end_2022_count_cohort/referee_extension/annual_cluster_jaccard.csv": {
+      "bytes": 15895,
+      "sha256": "60da0d0f729a362fc0be041fd7ba3a67f9805879ac6b8dde965935fc0688f000"
+    },
+    "results/year_end_2022_count_cohort/referee_extension/annual_manifest.json": {
+      "bytes": 1521,
+      "sha256": "e4da42432b220a65b16f9d055870c221e1a3af19caaf939f49339e0b6d161035"
+    },
+    "results/year_end_2022_count_cohort/referee_extension/annual_resampling.csv": {
+      "bytes": 9429,
+      "sha256": "2782c71025d12a2a71044fabf05e48a2a64c3dd55fd51ac419160942074499d9"
+    },
+    "results/year_end_2022_count_cohort/referee_extension/annual_samples.npz": {
+      "bytes": 491786,
+      "sha256": "ce9178c8ba46a35f05d591b384cc7572ca455f72fbf7ac302f73c33fdac86576"
+    },
+    "results/year_end_2022_count_cohort/referee_extension/candidate_manifest.json": {
+      "bytes": 1776,
+      "sha256": "4ce1f92291d2fab0c9f1e8b10cb820059a7cb764bcd7daeedae8e271545e9760"
+    },
+    "results/year_end_2022_count_cohort/referee_extension/candidate_threshold_comparison.csv": {
+      "bytes": 214,
+      "sha256": "ae4f76ebddb78dac07b8c23b29f43b44c3511bb55b8d2231ac5d80b3beed77ee"
+    },
+    "results/year_end_2022_count_cohort/referee_extension/network_202201_coverage.json": {
+      "bytes": 450,
+      "sha256": "ffa4c6b8157a46cf6068766ce9e14b411fae2deb36fda41aec3fa668cb829f3b"
+    },
+    "results/year_end_2022_count_cohort/referee_extension/network_202202_coverage.json": {
+      "bytes": 450,
+      "sha256": "5cd7c2b2d23b53bd5fd8c60d0d544d9e74fb21912911b327613a107c7e87e042"
+    },
+    "results/year_end_2022_count_cohort/referee_extension/network_202203_coverage.json": {
+      "bytes": 450,
+      "sha256": "e74db11f461efb74a3e6296586c61b05ec7a371bdb583e436be239ea10ce7017"
+    },
+    "results/year_end_2022_count_cohort/referee_extension/network_202204_coverage.json": {
+      "bytes": 450,
+      "sha256": "9dca4567baa4a26a2e3d45abec419172a24a92729a88d4a5bb1d4a1859460fc6"
+    },
+    "results/year_end_2022_count_cohort/referee_extension/network_202205_coverage.json": {
+      "bytes": 451,
+      "sha256": "362c617d8167529ad7a9b1cbe251c660c7e26d81a4ff0faf92fb924df13844aa"
+    },
+    "results/year_end_2022_count_cohort/referee_extension/network_202206_coverage.json": {
+      "bytes": 450,
+      "sha256": "78e60f1e9c866747eac6a17c636d0d48a63a5e83e0367d28bd9ed4052169e9be"
+    },
+    "results/year_end_2022_count_cohort/referee_extension/network_202207_coverage.json": {
+      "bytes": 451,
+      "sha256": "142f5f2e98a042a6c3a46ceb2c185a50d3e627ac7446df4c3e14faad78f61e2f"
+    },
+    "results/year_end_2022_count_cohort/referee_extension/network_202208_coverage.json": {
+      "bytes": 451,
+      "sha256": "edf740545d151f39308d65a4afdf71c78f2e13934b399cc2e6fb64eec36fde29"
+    },
+    "results/year_end_2022_count_cohort/referee_extension/network_202209_coverage.json": {
+      "bytes": 451,
+      "sha256": "709b85150630899a8b34d58afd3635394c96e4b58f8e6d46cea3f5188849d9a6"
+    },
+    "results/year_end_2022_count_cohort/referee_extension/network_202210_coverage.json": {
+      "bytes": 451,
+      "sha256": "02376a1f2c8e769845c0d2083d61a56a6f8d43617d998b9a4879216ecfb2d893"
+    },
+    "results/year_end_2022_count_cohort/referee_extension/network_202211_coverage.json": {
+      "bytes": 451,
+      "sha256": "9d6a8cd8c1fec65524439c85efe879b5bdad104d07c17c7a29219e50a99122f4"
+    },
+    "results/year_end_2022_count_cohort/referee_extension/network_202212_coverage.json": {
+      "bytes": 451,
+      "sha256": "74705dd6137508c7e51e3d4af3d1edeea225b6c79adb92f9957cffc6f3261b78"
+    },
+    "results/year_end_2022_count_cohort/referee_extension/network_all_tests.csv": {
+      "bytes": 35080,
+      "sha256": "26467f8ec4866dc7cc961b3fc2799327d7129492bcf6ecee959c9f252d83a28f"
+    },
+    "results/year_end_2022_count_cohort/referee_extension/network_baseline_agreement.csv": {
+      "bytes": 102,
+      "sha256": "5454b199febd02241aa617417573386be7818341633dd07807bbee5c6b204f14"
+    },
+    "results/year_end_2022_count_cohort/referee_extension/network_extension_with_global_correction.csv": {
+      "bytes": 37859,
+      "sha256": "866a934fbb7837028ad837b9f594514610861b33bf479d11ab0086663fef0944"
+    },
+    "results/year_end_2022_count_cohort/referee_extension/network_manifest.json": {
+      "bytes": 14057,
+      "sha256": "beb384cecdae985dd3110e8c052222b1a0549bf4b33489924bd043de1e904510"
+    },
+    "results/year_end_2022_count_cohort/referee_extension/network_original_with_global_correction.csv": {
+      "bytes": 16088,
+      "sha256": "22205d748880780e122aaf777c776faca36228be43b8905c6016d8d9e5354876"
+    },
+    "results/year_end_2022_count_cohort/referee_extension/network_partition_sizes.csv": {
+      "bytes": 797,
+      "sha256": "d8fdda28dd4cb79939aabf90d3c339c7fbbbc57695828f0f8159d07b78cefe9f"
+    },
+    "results/year_end_2022_count_cohort/referee_extension/network_summary.csv": {
+      "bytes": 2093,
+      "sha256": "cf935b53dc14cc1c6161123db96a47479cf797f89594be88f54c6346ec43ea10"
+    },
+    "results/year_end_2022_count_cohort/referee_extension/network_summary_global300.csv": {
+      "bytes": 2177,
+      "sha256": "b6dd84b8b80ee6b46c061b7c7cd4b507371bbb3132505524eb80c0bb3405b0b7"
+    },
+    "results/year_end_2022_count_cohort/referee_extension/participation_inactivity.csv": {
+      "bytes": 1210,
+      "sha256": "75d3d313585db5e71cda97d7fcd897e984f41e146275642533aaad421843138a"
+    },
+    "results/year_end_2022_count_cohort/referee_extension/participation_manifest.json": {
+      "bytes": 1840,
+      "sha256": "59d17940774f0aa4590023b976a1e530c41ed9b04206dafdd9411065dfda0e13"
+    },
+    "results/year_end_2022_count_cohort/referee_extension/participation_pooled_scores.csv": {
+      "bytes": 807,
+      "sha256": "bcf36d151f33e19fb2685b3db906fcc5bdd0fdf1d7c02b313f943863aca448a8"
+    },
+    "results/year_end_2022_count_cohort/referee_extension/participation_prediction_intervals.csv": {
+      "bytes": 718,
+      "sha256": "ad1a1e4cd1b65b54bef0e85f459a24b25f6ae3b4f48347788f8ad206dc223ab2"
+    },
+    "results/year_end_2022_count_cohort/referee_extension/participation_prediction_scores.csv": {
+      "bytes": 11496,
+      "sha256": "e532e965f8b0892aa4c85b90277d9ff6bca8e0cc0a2dff5212a68f2f1c21bc88"
+    },
+    "results/year_end_2022_count_cohort/referee_extension/participation_state_exit.csv": {
+      "bytes": 825,
+      "sha256": "04b02be2d729578d0e4b7de6f23abaf73d23520e66cb8ba243723cba682637c0"
+    },
+    "results/year_end_2022_count_cohort/referee_extension/participation_transition_counts.csv": {
+      "bytes": 145,
+      "sha256": "3b6050583fc195beeacd5a3fee4eacba6626f55f20bd9882f5a200eb02f214e5"
+    },
+    "results/year_end_2022_count_cohort/referee_extension/participation_transition_probabilities.csv": {
+      "bytes": 355,
+      "sha256": "b0b94f33403e303b9cef27478d0b7809d221456e6287abeaf4120a4f1969b304"
+    },
+    "results/year_end_2022_count_cohort/referee_extension/population_jaccard.csv": {
+      "bytes": 10625,
+      "sha256": "3f21030efb0b4b6fb3b7ae2e2f334e187316538899f2b5f96b0dfc3b77084313"
+    },
+    "results/year_end_2022_count_cohort/referee_extension/population_manifest.json": {
+      "bytes": 1146,
+      "sha256": "0a92a52703e1e5c9b5c62c4e28c8fb00ce480268d97e9467ae51a21dbdedf9e9"
+    },
+    "results/year_end_2022_count_cohort/referee_extension/population_resampling.csv": {
+      "bytes": 5809,
+      "sha256": "c9203a073fabca7bb9d48636822aaf1daa38a71711f3a4ecfe2e059eb01ce5e3"
+    },
+    "results/year_end_2022_count_cohort/referee_extension/spectral_block_tests.csv": {
+      "bytes": 1076,
+      "sha256": "6cd5ad745d364f60f1fd50f28a603a48540f2f7c13cc5b6adedb7813b1ba5755"
+    },
+    "results/year_end_2022_count_cohort/referee_extension/spectral_manifest.json": {
+      "bytes": 994,
+      "sha256": "dbcc74c4a53fe4cd202628b3c92a09083c871c0f814048d8a2288b839b535551"
+    },
+    "results/year_end_2022_count_cohort/referee_extension/spectral_null_replicates.npz": {
+      "bytes": 64465,
+      "sha256": "6d95607a82150c4e3c4a52633c80691a99ade233a7fca9ee06bcaa334c924b96"
+    },
+    "results/year_end_2022_count_cohort/signals/annual_signal_overlap.csv": {
+      "bytes": 13572,
+      "sha256": "32c0963ad2ecd083781217bc77a883810cd2a11d86b3664dd618c98f7f481583"
+    },
+    "results/year_end_2022_count_cohort/signals/cross_representation_agreement.csv": {
+      "bytes": 6659,
+      "sha256": "6e3b0d7dc398b9ab88d8e2dd1371bcc8a9ca63fc6391519fb783e5b9c6fcbeb7"
+    },
+    "results/year_end_2022_count_cohort/signals/full_cohort_feature_summary.csv": {
+      "bytes": 2135,
+      "sha256": "804027ebb69b8d8b53da98e34b6d7a342e9e9a057a157de26fe668538b6d7c70"
+    },
+    "results/year_end_2022_count_cohort/signals/manifest.json": {
+      "bytes": 4694,
+      "sha256": "6f932f5cfcbf9046cc2c034187a4b889cd15aefc55adb5c9da6bf1df30ed0e2f"
+    },
+    "results/year_end_2022_count_cohort/signals/signal_cluster_profiles.csv": {
+      "bytes": 11149,
+      "sha256": "d34e10d546d5f3cec8ad34a46da46335d176a096af6b64cbfd1a130bc227ee3b"
+    },
+    "results/year_end_2022_count_cohort/signals/signal_cross_representation.pdf": {
+      "bytes": 14204,
+      "sha256": "01ebd5278052ade8475692371f9b3e293956ab87cec181dc6e3fbd7e64b31f00"
+    },
+    "results/year_end_2022_count_cohort/signals/signal_model_resolution.csv": {
+      "bytes": 4326,
+      "sha256": "ac1f82f266ce8a2e018ed42e58370d74e7f950b60ac694fc12c770927d2a599d"
+    },
+    "results/year_end_2022_count_cohort/signals/signal_resolution_validation.pdf": {
+      "bytes": 17667,
+      "sha256": "01b04e6fbbb72ed86bda4ed1a2ca4f13f0194178663288af3277d3779d0cd107"
+    },
+    "results/year_end_2022_count_cohort/signals/signal_seed_stability.csv": {
+      "bytes": 2325,
+      "sha256": "aedc48056bb037bd4e2c8b466ef20ae93b6f0afc4f977e77964548a6b10c6005"
+    },
+    "results/year_end_2022_count_cohort/signals/timing_null_replicates.csv": {
+      "bytes": 60881,
+      "sha256": "2af29c917d490a1dc2310acf7e9b013384710b4f51bdf886cd80d8f4501b9d7d"
+    },
+    "results/year_end_2022_count_cohort/signals/timing_surrogate_tests.csv": {
+      "bytes": 392,
+      "sha256": "5541a00cb8a7d6991204ba860e8d00a54a146f576c3eef25f4c62b74b2cc06e5"
+    },
+    "results/year_end_2022_count_cohort/validation_completion.json": {
+      "bytes": 942,
+      "sha256": "2bdb44aff37c6b5636409771562b2a10b6b2bfba6ef967d0c9526ec800c048cc"
+    },
+    "results/year_end_2022_full_cohort/README.md": {
+      "bytes": 1029,
+      "sha256": "835fce7aa7fbb44ad5fb690c1dffb055fa053872da4413f03a07923335efaa3e"
+    },
+    "results/year_end_2022_full_cohort/YEAR_END_READY.json": {
+      "bytes": 496,
+      "sha256": "0f73be66b7e42fb5a56573913375cc90004d393e951c278bdf95b0da5dc99793"
+    },
+    "results/year_end_2022_full_cohort/cohort_members.csv.gz": {
+      "bytes": 56745189,
+      "sha256": "01c9cebe456e3a2cabc9e50aa74be99e094477d746012d2163d553fd2c7c6472"
+    },
+    "results/year_end_2022_full_cohort/month_end_blocks.csv": {
+      "bytes": 1377,
+      "sha256": "5d18ee5ae531132b56ca78d587e11659cd3cfdd52a881b6076b75791d5c2221e"
+    },
+    "results/year_end_2022_full_cohort/status.json": {
+      "bytes": 516,
+      "sha256": "658eb3ae18776f8df63b3ef640e59fb979612c62589bbd5fe73d853c11213406"
+    }
+  }
+}

@@ -14,7 +14,7 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 def main():
-    source = ROOT / "results_v3/year_end_2022_count_cohort/signals/annual_signal_overlap.csv"
+    source = ROOT / "results/year_end_2022_count_cohort/signals/annual_signal_overlap.csv"
     overlap = pd.read_csv(source)
     plt.rcParams.update({"font.family": "serif", "font.size": 10, "pdf.fonttype": 42})
     figure, axes = plt.subplots(1, 2, figsize=(7.16, 2.55))
