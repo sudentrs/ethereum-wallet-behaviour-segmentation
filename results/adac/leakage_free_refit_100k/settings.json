@@ -1,0 +1,30 @@
+{
+  "features_sha256": "7651023a9493f1dae1004f19a330182412c4a0eccbc643084cdb0daba4f1b6f5",
+  "cohort_sha256": "01c9cebe456e3a2cabc9e50aa74be99e094477d746012d2163d553fd2c7c6472",
+  "feature_names": [
+    "active_days_observed",
+    "activity_span_days",
+    "activity_density",
+    "total_tx",
+    "avg_daily_tx_count",
+    "max_daily_tx_count",
+    "std_daily_tx_count",
+    "in_active_days",
+    "out_active_days",
+    "both_active_days",
+    "in_active_day_ratio",
+    "out_active_day_ratio",
+    "both_active_day_ratio",
+    "in_out_day_balance",
+    "tx_count_cv",
+    "tx_concentration_ratio"
+  ],
+  "rows": 2508997,
+  "evaluation_size": 50000,
+  "subset_size": 100000,
+  "replicates": 20,
+  "seed": 70492,
+  "sklearn": "1.6.0",
+  "reference": "all nonevaluation rows",
+  "scaling": "separate robust scaler fitted on each model training set"
+}
