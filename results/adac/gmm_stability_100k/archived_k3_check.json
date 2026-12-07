@@ -1,0 +1,10 @@
+{
+  "k": 5,
+  "covariance": "full",
+  "bic": -3508234.907376627,
+  "ari_archived_k3": 0.0572096175478948,
+  "converged": true,
+  "feature_sha256": "7651023a9493f1dae1004f19a330182412c4a0eccbc643084cdb0daba4f1b6f5",
+  "reference_labels_sha256": "efb7359b926ceaa3497a2aa16c318b95919c22d7592a4e5649493dc472e633e4",
+  "warning": "Reference labels must be verified against the archived feature row order and manifest."
+}

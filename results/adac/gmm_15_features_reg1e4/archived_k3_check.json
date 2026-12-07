@@ -1,0 +1,12 @@
+{
+  "k": 6,
+  "covariance": "full",
+  "bic": -1498067.9261091126,
+  "ari_archived_k3": 0.14059216604425756,
+  "converged": true,
+  "drop_feature": "in_out_day_balance",
+  "reg_covar": 0.0001,
+  "feature_sha256": "7651023a9493f1dae1004f19a330182412c4a0eccbc643084cdb0daba4f1b6f5",
+  "reference_labels_sha256": "efb7359b926ceaa3497a2aa16c318b95919c22d7592a4e5649493dc472e633e4",
+  "warning": "Reference labels must be verified against the archived feature row order and manifest."
+}

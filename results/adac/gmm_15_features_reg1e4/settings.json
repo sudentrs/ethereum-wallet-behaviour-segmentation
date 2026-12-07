@@ -1,0 +1,27 @@
+{
+  "sample_size": 100000,
+  "sample_seed": 74110,
+  "replicates": 10,
+  "features": [
+    "active_days_observed",
+    "activity_span_days",
+    "activity_density",
+    "total_tx",
+    "avg_daily_tx_count",
+    "max_daily_tx_count",
+    "std_daily_tx_count",
+    "in_active_days",
+    "out_active_days",
+    "both_active_days",
+    "in_active_day_ratio",
+    "out_active_day_ratio",
+    "both_active_day_ratio",
+    "tx_count_cv",
+    "tx_concentration_ratio"
+  ],
+  "sklearn": "1.8.0",
+  "reg_covar": 0.0001,
+  "feature_sha256": "7651023a9493f1dae1004f19a330182412c4a0eccbc643084cdb0daba4f1b6f5",
+  "bootstrap": "within sample; duplicates retained in fit, unique sampled rows for Jaccard",
+  "prediction_strength": "independent half splits; minimum pairwise coassignment within test-fitted clusters"
+}
