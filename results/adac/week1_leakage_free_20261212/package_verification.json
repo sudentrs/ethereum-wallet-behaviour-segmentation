@@ -1,0 +1,43 @@
+{
+  "verified_on": "2026-12-12",
+  "passed": true,
+  "focused_tests_passed": 12,
+  "relative_document_links_valid": true,
+  "producer_and_verifier_hashes_match": true,
+  "original_feature_and_cohort_hashes_unchanged": true,
+  "original_tracked_manuscript_and_results_unchanged": true,
+  "summary_report_numbers_checked": true,
+  "figure_visually_inspected": "Readable labels, legends and all repeat points; no clipping observed.",
+  "computational_audit_passed": true,
+  "external_human_statistical_review_completed": false,
+  "artifacts": {
+    "ari_distributions.png": "8cdf16dc16bdc4280889539cbab2f96d15a8fb0320069a6d515c70083fbac286",
+    "ari_distributions.svg": "b32c37057553ee7f34f12b4bc9de0a6ed2ac0a957a2c9a3bc68b41d0216f87e9",
+    "ari_summary.csv": "afc7bee8a46eb379a1faab86104461fa346e7216144064ef271f47c46f57ca63",
+    "COMPLETE": "5e1f8562208322ba8dbd7567515383ac6ebf909de2eca4b674a5bfa781adcae4",
+    "completion.json": "8802e2cd21e6080dc10ae790eb5c8e03f06b0ae33f612cc3141f3984c75a683e",
+    "computational_audit.json": "c4c1a5a34b4595d8b0c5cab278d1d0a7ca4163980c2e2bbead179028bc446ccf",
+    "figure_manifest.json": "f64e6cc3f931f9262ac1c80e2f800072488c5334383362abb47010dda0504198",
+    "input_audit.json": "bf6e6b099dd51697bcc5d984949f1ec82b45e1d3c68ae6bdeb0d74452895c071",
+    "leakage_audit.json": "5ec17e9468cd14826f8733ead933935362a4c39a62cb1b4d3fb6930731b92489",
+    "old_new_comparison.csv": "e8bf09c907288a648c7fbe067e3ba1917094c2962c703a7d0bfa42846fadfece",
+    "README.md": "db83efc130fe466857a65b63722924dcc2c51252510f935dfc1c4267bc7a9d8c",
+    "reconstructed_sample_audit.csv": "a29ba0725169b49c4836836bf21b76414ede51799fe77ea6c9ad101545c20efa",
+    "reference_diagnostics.csv": "a145d69199a57c0f982e47962a2a497be0bcb8e2b35a3ec5c6a9c0f0bf88fbb0",
+    "scaler_audit.csv": "e5c892ffffdda50cb2420ed9cf1a227b903793245133abdbc534984286173469",
+    "settings.json": "9f5b665f739fe46e59973589d0f79d01f247da6830faff30d43ca0d7157a2817",
+    "subset_refit_ari.csv": "6edcf561d832cdde8ec2fec0bcfbe6535e8db30c850707e4f590d84c5a18715d"
+  },
+  "documentation": {
+    "PROTOCOL.md": "dc3332204942b4c32b30093f39e07caa41ba313ba95705a022a250b19acd0f4a",
+    "README.md": "6d0d5b188500df8e03f553475641c3bbc1fd9083bf7e150edc2cc00bf7215872",
+    "RESULTS.md": "58dec72b43176c875eb90aaad1afbf03a1fb5323e73ff34bdb39a65b17dedd68",
+    "WEEKLY_UPDATE_DRAFT.md": "dcaba90062270ad3b7db42f0ee3ccc418a459ff5d20b88b20ef164fe6deea56e"
+  },
+  "source_files": {
+    "scripts/adac_week1_refit.py": "f113d8eef52e53e810fe42ee77933d9f0b5cebb0a97cdc01188a6cd59ba8b127",
+    "scripts/audit_adac_week1.py": "c8123839903380c27b2a88ed1021c69b1bb1b3646cd8431f7dda564d654837fb",
+    "scripts/summarize_adac_week1.py": "20b3196295bff2642e9b7b36a9887bf8e6f7d836ca7650f69578b26a1804061a",
+    "tests/test_adac_week1.py": "99cad7f7378a6def4cb29a3774f453ea2273c3474ea97d221aa4cc565eb3b420"
+  }
+}

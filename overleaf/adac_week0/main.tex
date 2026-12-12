@@ -1,0 +1,58 @@
+% Week 0 preparation starter, 11 December 2026.
+% This is a drafting outline, not a submission-ready manuscript.
+% Official class and sn-basic style are copied unchanged from version 3.1.
+\documentclass[pdflatex,sn-basic]{sn-jnl}
+\usepackage{amsmath,amssymb,booktabs}
+\raggedbottom
+
+\begin{document}
+\title[Layered validation drafting starter]{Layered Validation of Behavioural Clustering: Ethereum Wallet Segmentation}
+% Author identifiers intentionally belong in the separate title_page.tex.
+\abstract{Drafting placeholder. Replace this paragraph with a results-based abstract after the analytical checks and author review. This short placeholder is deliberately not a compliant final abstract.}
+\keywords{Clustering validation, Cluster stability, Resampling, Model selection, Behavioural segmentation, Ethereum}
+\maketitle
+
+\noindent\textbf{Preparation starter only.} This document checks the Springer
+Nature class, author--year references and proposed section structure. It contains
+no newly accepted empirical claims. The current manuscript and preliminary
+results are preserved elsewhere in the repository. The abstract, classifications,
+declarations and substantive sections require author completion.
+
+\section{Introduction}
+\textit{Drafting task: specify the practical validation question, intended use and
+contribution against the reviewed literature.}
+
+\section{Clustering validation background}
+\textit{Drafting task: distinguish perturbation stability, partition agreement,
+cluster-wise stability and predictive reproducibility.}
+Relevant starting points include \citet{vonluxburg2010stability},
+\citet{hennig2007clusterwise} and \citet{tibshirani2005prediction}.
+Compare the contribution explicitly with \citet{hennig2022comparison} and
+\citet{grane2026robust}; do not claim that disagreement among criteria is new.
+
+\section{Layered protocol}
+\textit{Drafting task: define inputs, outputs, independent randomization streams,
+training-only preprocessing, evaluation sets and each layer's interpretation.
+Add the protocol algorithm and the table of questions and limits.}
+
+\section{Data and representation}
+\textit{Drafting task: state the cohort definition, features, transformations,
+provenance and representation variants, including the GMM rank issue.}
+
+\section{Results by layer}
+\textit{Drafting task: integrate audited results and a stability ladder. Keep
+exploratory and frozen results distinct; do not replace prior numbers silently.}
+
+\section{What the disagreements teach}
+\textit{Drafting task: explain what each result permits, where criteria disagree
+and how a reader could reuse the reporting protocol.}
+
+\section{Limitations}
+\textit{Drafting task: collect scope, sampling, model and external-validation
+limitations; identify checks that remain unfinished.}
+
+% Candidate MSC code: 62H30 (classification and discrimination; cluster analysis).
+% Add journal-supported MSC markup after the authors confirm the final codes.
+% Provide identifying declarations in the separate title page during review.
+\bibliography{../../docs/adac_week0/adac_verified_references}
+\end{document}

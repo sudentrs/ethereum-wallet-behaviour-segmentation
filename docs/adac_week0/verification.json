@@ -1,0 +1,59 @@
+{
+  "verified_on": "2026-12-11",
+  "passed": true,
+  "verified_reference_pool": 38,
+  "original_bibliographic_entries_accounted_for": 33,
+  "quarantined_legacy_entries": 1,
+  "focused_full_text_adac_reviews": 10,
+  "relative_document_links": "passed",
+  "original_source_hashes_preserved": true,
+  "tracked_originals_equal_to_7d1bb12": [
+    "overleaf/main.tex",
+    "docs/adac_core_references.bib",
+    "docs/ADAC_LITERATURE_WORKING.md",
+    "docs/ADAC_WEEKLY_UPDATE_DRAFT.md",
+    "overleaf/supplementary.tex",
+    "paper/main.pdf",
+    "paper/Supplementary_Material.pdf"
+  ],
+  "baseline_comparison": "Normalize CRLF/LF for text; compare PDFs byte-for-byte.",
+  "official_class_and_style_unmodified": true,
+  "bibliography_fixture_items": 38,
+  "bibliography_sha256": "ec6f91f1c7910087eff68244c9cbb6aaaf9c96df53bae3a3a24feee12135bf72",
+  "compilation_engine": "Tectonic 0.17.0 (XeTeX), with official pdflatex class option",
+  "compiled_documents": [
+    {
+      "source": "overleaf/adac_week0/main.tex",
+      "source_sha256": "feacc58036076512e61c9965e8b69833d897ca2dd86697946331b914cb3d6222",
+      "pdf_pages": 2,
+      "pdf_sha256": "c489add8a1e857ecef7c20616f47b6300de567ef5c098beb5b0148adb9bfc4d6",
+      "exit_code": 0,
+      "visual_inspection": "All pages reviewed; no clipping, overlap or missing glyphs observed."
+    },
+    {
+      "source": "overleaf/adac_week0/title_page.tex",
+      "source_sha256": "981a7e3baa1c4e825c3bb3f6a2dffbab2e5a72ddb1504601321c40c3215ec3ee",
+      "pdf_pages": 1,
+      "pdf_sha256": "97b0d81661b21c3708fbcb0bb6c5c8085ac790dfc5b09b405d30cbda3638408f",
+      "exit_code": 0,
+      "visual_inspection": "All pages reviewed; no clipping, overlap or missing glyphs observed."
+    },
+    {
+      "source": "overleaf/adac_week0/references_check.tex",
+      "source_sha256": "cdab7666373ffed5674e09eefa7b76fe389d6eeb140810fb75c3f8931d5bbdc5",
+      "pdf_pages": 4,
+      "pdf_sha256": "7227c7668fc74aab9acb09738bbd8fcb0b168bfbf354bcc72f81dfffcf219523",
+      "exit_code": 0,
+      "visual_inspection": "All pages reviewed; no clipping, overlap or missing glyphs observed."
+    }
+  ],
+  "remaining_nonfatal_build_messages": [
+    "Underfull boxes from short starter/reference pages; no overflow found.",
+    "Fontconfig configuration warning; PDF rendering and text extraction succeeded."
+  ],
+  "limitations": [
+    "The starter contains deliberate placeholders and is not a completed submission.",
+    "Bibliographic verification does not establish citation-to-claim coverage.",
+    "No scientific analyses, independent proof checks or statistical audits were run for this preparation task."
+  ]
+}

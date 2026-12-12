@@ -1,0 +1,800 @@
+[
+  {
+    "key": "agarwal2021temporal",
+    "type": "article",
+    "fields": {
+      "author": "Agarwal, Rachit and Barve, Shikhar and Shukla, Sandeep Kumar",
+      "title": "Detecting malicious accounts in permissionless blockchains using temporal graph properties",
+      "year": "2021",
+      "journal": "Applied Network Science",
+      "doi": "10.1007/s41109-020-00338-3",
+      "url": "https://doi.org/10.1007/s41109-020-00338-3",
+      "volume": "6",
+      "number": "1",
+      "pages": "9"
+    },
+    "verified_on": "2026-12-11",
+    "evidence_urls": [
+      "https://api.crossref.org/works/10.1007/s41109-020-00338-3",
+      "https://doi.org/10.1007/s41109-020-00338-3"
+    ],
+    "overrides": []
+  },
+  {
+    "key": "akhanli2020calibrated",
+    "type": "article",
+    "fields": {
+      "author": "Akhanli, Serhat Emre and Hennig, Christian",
+      "title": "Comparing clusterings and numbers of clusters by aggregation of calibrated clustering validity indexes",
+      "year": "2020",
+      "journal": "Statistics and Computing",
+      "doi": "10.1007/s11222-020-09958-2",
+      "url": "https://doi.org/10.1007/s11222-020-09958-2",
+      "volume": "30",
+      "number": "5",
+      "pages": "1523--1544"
+    },
+    "verified_on": "2026-12-11",
+    "evidence_urls": [
+      "https://api.crossref.org/works/10.1007/s11222-020-09958-2",
+      "https://doi.org/10.1007/s11222-020-09958-2"
+    ],
+    "overrides": []
+  },
+  {
+    "key": "aschenbruck2026initialization",
+    "type": "article",
+    "fields": {
+      "author": "Aschenbruck, Rabea and Szepannek, Gero and Wilhelm, Adalbert F. X.",
+      "title": "Initialization strategies for clustering mixed-type data with the k-prototypes algorithm",
+      "year": "2026",
+      "journal": "Advances in Data Analysis and Classification",
+      "doi": "10.1007/s11634-025-00639-4",
+      "url": "https://doi.org/10.1007/s11634-025-00639-4",
+      "volume": "20",
+      "number": "4",
+      "pages": "1159--1188"
+    },
+    "verified_on": "2026-12-11",
+    "evidence_urls": [
+      "https://api.crossref.org/works/10.1007/s11634-025-00639-4",
+      "https://doi.org/10.1007/s11634-025-00639-4"
+    ],
+    "overrides": []
+  },
+  {
+    "key": "benhur2002stability",
+    "type": "inproceedings",
+    "verified_on": "2026-12-11",
+    "fields": {
+      "author": "Ben-Hur, Asa and Elisseeff, Andre and Guyon, Isabelle",
+      "title": "A stability based method for discovering structure in clustered data",
+      "booktitle": "Pacific Symposium on Biocomputing 2002",
+      "pages": "6--17",
+      "year": "2002",
+      "publisher": "World Scientific",
+      "doi": "10.1142/9789812799623_0002",
+      "url": "https://doi.org/10.1142/9789812799623_0002"
+    },
+    "evidence_urls": [
+      "https://psb.stanford.edu/psb-online/proceedings/psb02/benhur.pdf",
+      "https://api.crossref.org/works/10.1142/9789812799623_0002"
+    ],
+    "overrides": [
+      "Use proceedings year 2002 from original PSB article; Crossref publication month is December 2001."
+    ]
+  },
+  {
+    "key": "beres2021blockchain",
+    "type": "inproceedings",
+    "fields": {
+      "author": "Beres, Ferenc and Seres, Istvan A. and Benczur, Andras A. and Quintyne-Collins, Mikerah",
+      "title": "Blockchain is Watching You: Profiling and Deanonymizing Ethereum Users",
+      "year": "2021",
+      "booktitle": "2021 IEEE International Conference on Decentralized Applications and Infrastructures (DAPPS)",
+      "doi": "10.1109/dapps52256.2021.00013",
+      "url": "https://doi.org/10.1109/dapps52256.2021.00013",
+      "pages": "69--78"
+    },
+    "verified_on": "2026-12-11",
+    "evidence_urls": [
+      "https://api.crossref.org/works/10.1109/DAPPS52256.2021.00013",
+      "https://doi.org/10.1109/dapps52256.2021.00013"
+    ],
+    "overrides": []
+  },
+  {
+    "key": "bonifazi2022userspectra",
+    "type": "article",
+    "fields": {
+      "author": "Bonifazi, Gianluca and Corradini, Enrico and Ursino, Domenico and Virgili, Luca",
+      "title": "Defining user spectra to classify Ethereum users based on their behavior",
+      "year": "2022",
+      "journal": "Journal of Big Data",
+      "doi": "10.1186/s40537-022-00586-3",
+      "url": "https://doi.org/10.1186/s40537-022-00586-3",
+      "volume": "9",
+      "number": "1",
+      "pages": "37"
+    },
+    "verified_on": "2026-12-11",
+    "evidence_urls": [
+      "https://api.crossref.org/works/10.1186/s40537-022-00586-3",
+      "https://doi.org/10.1186/s40537-022-00586-3"
+    ],
+    "overrides": []
+  },
+  {
+    "key": "differentiable2026activity",
+    "type": "article",
+    "fields": {
+      "author": "Bouguelia, Mohamed-Rafik",
+      "title": "An effective differentiable clustering approach for human activity recognition",
+      "year": "2026",
+      "journal": "Advances in Data Analysis and Classification",
+      "doi": "10.1007/s11634-026-00671-y",
+      "url": "https://doi.org/10.1007/s11634-026-00671-y",
+      "note": "Published online in 2026; volume and final page range not yet assigned in inspected record"
+    },
+    "verified_on": "2026-12-11",
+    "evidence_urls": [
+      "https://api.crossref.org/works/10.1007/s11634-026-00671-y",
+      "https://doi.org/10.1007/s11634-026-00671-y"
+    ],
+    "overrides": []
+  },
+  {
+    "key": "chacon2023minimum",
+    "type": "article",
+    "fields": {
+      "author": "Chacón, José E. and Rastrojo, Ana I.",
+      "title": "Minimum adjusted Rand index for two clusterings of a given size",
+      "year": "2023",
+      "journal": "Advances in Data Analysis and Classification",
+      "doi": "10.1007/s11634-022-00491-w",
+      "url": "https://doi.org/10.1007/s11634-022-00491-w",
+      "volume": "17",
+      "number": "1",
+      "pages": "125--133"
+    },
+    "verified_on": "2026-12-11",
+    "evidence_urls": [
+      "https://api.crossref.org/works/10.1007/s11634-022-00491-w",
+      "https://doi.org/10.1007/s11634-022-00491-w"
+    ],
+    "overrides": []
+  },
+  {
+    "key": "cohen1960agreement",
+    "type": "article",
+    "fields": {
+      "author": "Cohen, Jacob",
+      "title": "A Coefficient of Agreement for Nominal Scales",
+      "year": "1960",
+      "journal": "Educational and Psychological Measurement",
+      "doi": "10.1177/001316446002000104",
+      "url": "https://doi.org/10.1177/001316446002000104",
+      "volume": "20",
+      "number": "1",
+      "pages": "37--46"
+    },
+    "verified_on": "2026-12-11",
+    "evidence_urls": [
+      "https://api.crossref.org/works/10.1177/001316446002000104",
+      "https://doi.org/10.1177/001316446002000104"
+    ],
+    "overrides": []
+  },
+  {
+    "key": "costa2023benchmarking",
+    "type": "article",
+    "fields": {
+      "author": "Costa, Efthymios and Papatsouma, Ioanna and Markos, Angelos",
+      "title": "Benchmarking distance-based partitioning methods for mixed-type data",
+      "year": "2023",
+      "journal": "Advances in Data Analysis and Classification",
+      "doi": "10.1007/s11634-022-00521-7",
+      "url": "https://doi.org/10.1007/s11634-022-00521-7",
+      "volume": "17",
+      "number": "3",
+      "pages": "701--724"
+    },
+    "verified_on": "2026-12-11",
+    "evidence_urls": [
+      "https://api.crossref.org/works/10.1007/s11634-022-00521-7",
+      "https://doi.org/10.1007/s11634-022-00521-7"
+    ],
+    "overrides": []
+  },
+  {
+    "key": "functionalbitcoin2023",
+    "type": "article",
+    "fields": {
+      "author": "Febrero-Bande, Manuel and González-Manteiga, Wenceslao and Prallon, Brenda and Saporito, Yuri F.",
+      "title": "Functional classification of bitcoin addresses",
+      "year": "2023",
+      "journal": "Computational Statistics & Data Analysis",
+      "doi": "10.1016/j.csda.2022.107687",
+      "url": "https://doi.org/10.1016/j.csda.2022.107687",
+      "volume": "181",
+      "pages": "107687"
+    },
+    "verified_on": "2026-12-11",
+    "evidence_urls": [
+      "https://api.crossref.org/works/10.1016/j.csda.2022.107687",
+      "https://doi.org/10.1016/j.csda.2022.107687"
+    ],
+    "overrides": []
+  },
+  {
+    "key": "grane2026robust",
+    "type": "article",
+    "fields": {
+      "author": "Grané, Aurea and Scielzo-Ortiz, Fabio",
+      "title": "New distance-based robust clustering algorithms for large mixed-type data",
+      "year": "2026",
+      "journal": "Advances in Data Analysis and Classification",
+      "doi": "10.1007/s11634-026-00701-9",
+      "url": "https://doi.org/10.1007/s11634-026-00701-9",
+      "volume": "20",
+      "number": "3",
+      "pages": "923--963"
+    },
+    "verified_on": "2026-12-11",
+    "evidence_urls": [
+      "https://api.crossref.org/works/10.1007/s11634-026-00701-9",
+      "https://doi.org/10.1007/s11634-026-00701-9"
+    ],
+    "overrides": []
+  },
+  {
+    "key": "halkidi2001validation",
+    "type": "article",
+    "fields": {
+      "author": "Halkidi, Maria and Batistakis, Yannis and Vazirgiannis, Michalis",
+      "title": "On Clustering Validation Techniques",
+      "year": "2001",
+      "journal": "Journal of Intelligent Information Systems",
+      "doi": "10.1023/a:1012801612483",
+      "url": "https://doi.org/10.1023/a:1012801612483",
+      "volume": "17",
+      "number": "2--3",
+      "pages": "107--145"
+    },
+    "verified_on": "2026-12-11",
+    "evidence_urls": [
+      "https://api.crossref.org/works/10.1023/A%3A1012801612483",
+      "https://doi.org/10.1023/a:1012801612483"
+    ],
+    "overrides": []
+  },
+  {
+    "key": "hennig2007clusterwise",
+    "type": "article",
+    "fields": {
+      "author": "Hennig, Christian",
+      "title": "Cluster-wise assessment of cluster stability",
+      "year": "2007",
+      "journal": "Computational Statistics & Data Analysis",
+      "doi": "10.1016/j.csda.2006.11.025",
+      "url": "https://doi.org/10.1016/j.csda.2006.11.025",
+      "volume": "52",
+      "number": "1",
+      "pages": "258--271"
+    },
+    "verified_on": "2026-12-11",
+    "evidence_urls": [
+      "https://api.crossref.org/works/10.1016/j.csda.2006.11.025",
+      "https://doi.org/10.1016/j.csda.2006.11.025"
+    ],
+    "overrides": []
+  },
+  {
+    "key": "hennig2015true",
+    "type": "article",
+    "fields": {
+      "author": "Hennig, Christian",
+      "title": "What are the true clusters?",
+      "year": "2015",
+      "journal": "Pattern Recognition Letters",
+      "doi": "10.1016/j.patrec.2015.04.009",
+      "url": "https://doi.org/10.1016/j.patrec.2015.04.009",
+      "volume": "64",
+      "pages": "53--62"
+    },
+    "verified_on": "2026-12-11",
+    "evidence_urls": [
+      "https://api.crossref.org/works/10.1016/j.patrec.2015.04.009",
+      "https://doi.org/10.1016/j.patrec.2015.04.009"
+    ],
+    "overrides": []
+  },
+  {
+    "key": "hennig2022comparison",
+    "type": "article",
+    "fields": {
+      "author": "Hennig, Christian",
+      "title": "An empirical comparison and characterisation of nine popular clustering methods",
+      "year": "2022",
+      "journal": "Advances in Data Analysis and Classification",
+      "doi": "10.1007/s11634-021-00478-z",
+      "url": "https://doi.org/10.1007/s11634-021-00478-z",
+      "volume": "16",
+      "number": "1",
+      "pages": "201--229"
+    },
+    "verified_on": "2026-12-11",
+    "evidence_urls": [
+      "https://api.crossref.org/works/10.1007/s11634-021-00478-z",
+      "https://doi.org/10.1007/s11634-021-00478-z"
+    ],
+    "overrides": []
+  },
+  {
+    "key": "holm1979sequential",
+    "type": "article",
+    "verified_on": "2026-12-11",
+    "fields": {
+      "author": "Holm, Sture",
+      "title": "A Simple Sequentially Rejective Multiple Test Procedure",
+      "journal": "Scandinavian Journal of Statistics",
+      "volume": "6",
+      "number": "2",
+      "pages": "65--70",
+      "year": "1979",
+      "url": "https://www.jstor.org/stable/4615733"
+    },
+    "evidence_urls": [
+      "https://www.jstor.org/stable/i412579",
+      "https://onlinelibrary.wiley.com/doi/toc/10.1111/%28ISSN%291467-9469.50thanniversary"
+    ],
+    "overrides": [
+      "Retain stable JSTOR link; attempted Crossref DOI lookup was unsuccessful."
+    ]
+  },
+  {
+    "key": "hubert1985partitions",
+    "type": "article",
+    "fields": {
+      "author": "Hubert, Lawrence and Arabie, Phipps",
+      "title": "Comparing partitions",
+      "year": "1985",
+      "journal": "Journal of Classification",
+      "doi": "10.1007/bf01908075",
+      "url": "https://doi.org/10.1007/bf01908075",
+      "volume": "2",
+      "number": "1",
+      "pages": "193--218"
+    },
+    "verified_on": "2026-12-11",
+    "evidence_urls": [
+      "https://api.crossref.org/works/10.1007/BF01908075",
+      "https://doi.org/10.1007/bf01908075"
+    ],
+    "overrides": []
+  },
+  {
+    "key": "kuhn1955hungarian",
+    "type": "article",
+    "fields": {
+      "author": "Kuhn, H. W.",
+      "title": "The Hungarian method for the assignment problem",
+      "year": "1955",
+      "journal": "Naval Research Logistics Quarterly",
+      "doi": "10.1002/nav.3800020109",
+      "url": "https://doi.org/10.1002/nav.3800020109",
+      "volume": "2",
+      "number": "1--2",
+      "pages": "83--97"
+    },
+    "verified_on": "2026-12-11",
+    "evidence_urls": [
+      "https://api.crossref.org/works/10.1002/nav.3800020109",
+      "https://doi.org/10.1002/nav.3800020109"
+    ],
+    "overrides": []
+  },
+  {
+    "key": "lampainen2026incremental",
+    "type": "article",
+    "fields": {
+      "author": "Lampainen, Jenni and Joki, Kaisa and Karmitsa, Napsu and Mäkelä, Marko M.",
+      "title": "An efficient incremental algorithm for clustering large datasets",
+      "year": "2026",
+      "journal": "Advances in Data Analysis and Classification",
+      "doi": "10.1007/s11634-025-00661-6",
+      "url": "https://doi.org/10.1007/s11634-025-00661-6",
+      "note": "Published online in 2026; volume and final page range not yet assigned in inspected record"
+    },
+    "verified_on": "2026-12-11",
+    "evidence_urls": [
+      "https://api.crossref.org/works/10.1007/s11634-025-00661-6",
+      "https://doi.org/10.1007/s11634-025-00661-6"
+    ],
+    "overrides": []
+  },
+  {
+    "key": "lange2004stability",
+    "type": "article",
+    "fields": {
+      "author": "Lange, Tilman and Roth, Volker and Braun, Mikio L. and Buhmann, Joachim M.",
+      "title": "Stability-Based Validation of Clustering Solutions",
+      "year": "2004",
+      "journal": "Neural Computation",
+      "doi": "10.1162/089976604773717621",
+      "url": "https://doi.org/10.1162/089976604773717621",
+      "volume": "16",
+      "number": "6",
+      "pages": "1299--1323"
+    },
+    "verified_on": "2026-12-11",
+    "evidence_urls": [
+      "https://api.crossref.org/works/10.1162/089976604773717621",
+      "https://doi.org/10.1162/089976604773717621"
+    ],
+    "overrides": []
+  },
+  {
+    "key": "liang2018evolutionary",
+    "type": "article",
+    "fields": {
+      "author": "Liang, Jiaqi and Li, Linjing and Zeng, Daniel",
+      "title": "Evolutionary dynamics of cryptocurrency transaction networks: An empirical study",
+      "year": "2018",
+      "journal": "PLOS ONE",
+      "doi": "10.1371/journal.pone.0202202",
+      "url": "https://doi.org/10.1371/journal.pone.0202202",
+      "volume": "13",
+      "number": "8",
+      "pages": "e0202202"
+    },
+    "verified_on": "2026-12-11",
+    "evidence_urls": [
+      "https://api.crossref.org/works/10.1371/journal.pone.0202202",
+      "https://doi.org/10.1371/journal.pone.0202202"
+    ],
+    "overrides": []
+  },
+  {
+    "key": "tedge2020",
+    "type": "article",
+    "fields": {
+      "author": "Lin, Dan and Wu, Jiajing and Yuan, Qi and Zheng, Zibin",
+      "title": "T-EDGE: Temporal WEighted MultiDiGraph Embedding for Ethereum Transaction Network Analysis",
+      "year": "2020",
+      "journal": "Frontiers in Physics",
+      "doi": "10.3389/fphy.2020.00204",
+      "url": "https://doi.org/10.3389/fphy.2020.00204",
+      "volume": "8",
+      "pages": "204"
+    },
+    "verified_on": "2026-12-11",
+    "evidence_urls": [
+      "https://api.crossref.org/works/10.3389/fphy.2020.00204",
+      "https://doi.org/10.3389/fphy.2020.00204"
+    ],
+    "overrides": []
+  },
+  {
+    "key": "liu2022stability",
+    "type": "article",
+    "fields": {
+      "author": "Liu, Tianmou and Yu, Han and Blair, Rachael Hageman",
+      "title": "Stability estimation for unsupervised clustering: A review",
+      "year": "2022",
+      "journal": "WIREs Computational Statistics",
+      "doi": "10.1002/wics.1575",
+      "url": "https://doi.org/10.1002/wics.1575",
+      "volume": "14",
+      "number": "6",
+      "pages": "e1575"
+    },
+    "verified_on": "2026-12-11",
+    "evidence_urls": [
+      "https://api.crossref.org/works/10.1002/wics.1575",
+      "https://doi.org/10.1002/wics.1575"
+    ],
+    "overrides": []
+  },
+  {
+    "key": "withoutpain2025",
+    "type": "article",
+    "fields": {
+      "author": "Malsiner-Walli, Gertraud and Grün, Bettina and Frühwirth-Schnatter, Sylvia",
+      "title": "Without pain – clustering categorical data using a Bayesian mixture of finite mixtures of latent class analysis models",
+      "year": "2026",
+      "journal": "Advances in Data Analysis and Classification",
+      "doi": "10.1007/s11634-025-00640-x",
+      "url": "https://doi.org/10.1007/s11634-025-00640-x",
+      "volume": "20",
+      "number": "4",
+      "pages": "1033--1068"
+    },
+    "verified_on": "2026-12-11",
+    "evidence_urls": [
+      "https://api.crossref.org/works/10.1007/s11634-025-00640-x",
+      "https://doi.org/10.1007/s11634-025-00640-x"
+    ],
+    "overrides": []
+  },
+  {
+    "key": "meila2007comparison",
+    "type": "article",
+    "fields": {
+      "author": "Meilă, Marina",
+      "title": "Comparing clusterings—an information based distance",
+      "year": "2007",
+      "journal": "Journal of Multivariate Analysis",
+      "doi": "10.1016/j.jmva.2006.11.013",
+      "url": "https://doi.org/10.1016/j.jmva.2006.11.013",
+      "volume": "98",
+      "number": "5",
+      "pages": "873--895"
+    },
+    "verified_on": "2026-12-11",
+    "evidence_urls": [
+      "https://api.crossref.org/works/10.1016/j.jmva.2006.11.013",
+      "https://doi.org/10.1016/j.jmva.2006.11.013"
+    ],
+    "overrides": []
+  },
+  {
+    "key": "rousseeuw1987silhouettes",
+    "type": "article",
+    "fields": {
+      "author": "Rousseeuw, Peter J.",
+      "title": "Silhouettes: A graphical aid to the interpretation and validation of cluster analysis",
+      "year": "1987",
+      "journal": "Journal of Computational and Applied Mathematics",
+      "doi": "10.1016/0377-0427(87)90125-7",
+      "url": "https://doi.org/10.1016/0377-0427(87)90125-7",
+      "volume": "20",
+      "pages": "53--65"
+    },
+    "verified_on": "2026-12-11",
+    "evidence_urls": [
+      "https://api.crossref.org/works/10.1016/0377-0427%2887%2990125-7",
+      "https://doi.org/10.1016/0377-0427(87)90125-7"
+    ],
+    "overrides": []
+  },
+  {
+    "key": "schwarz1978bic",
+    "type": "article",
+    "fields": {
+      "author": "Schwarz, Gideon",
+      "title": "Estimating the Dimension of a Model",
+      "year": "1978",
+      "journal": "The Annals of Statistics",
+      "doi": "10.1214/aos/1176344136",
+      "url": "https://doi.org/10.1214/aos/1176344136",
+      "volume": "6",
+      "number": "2",
+      "pages": "461--464"
+    },
+    "verified_on": "2026-12-11",
+    "evidence_urls": [
+      "https://api.crossref.org/works/10.1214/aos/1176344136",
+      "https://doi.org/10.1214/aos/1176344136"
+    ],
+    "overrides": []
+  },
+  {
+    "key": "scrucca2016mclust",
+    "type": "article",
+    "fields": {
+      "author": "Scrucca, Luca and Fop, Michael and Murphy, T. Brendan and Raftery, Adrian E.",
+      "title": "mclust 5: Clustering, Classification and Density Estimation Using Gaussian Finite Mixture Models",
+      "year": "2016",
+      "journal": "The R Journal",
+      "doi": "10.32614/rj-2016-021",
+      "url": "https://doi.org/10.32614/rj-2016-021",
+      "volume": "8",
+      "number": "1",
+      "pages": "289--317"
+    },
+    "verified_on": "2026-12-11",
+    "evidence_urls": [
+      "https://api.crossref.org/works/10.32614/RJ-2016-021",
+      "https://doi.org/10.32614/rj-2016-021"
+    ],
+    "overrides": [
+      "Publisher article supplies complete page span and properly punctuated author names."
+    ]
+  },
+  {
+    "key": "somin2025erc2022",
+    "type": "misc",
+    "verified_on": "2026-12-11",
+    "fields": {
+      "author": "Somin, Shahar",
+      "title": "ERC-20 Trading 2022",
+      "year": "2025",
+      "publisher": "Harvard Dataverse",
+      "howpublished": "Harvard Dataverse",
+      "doi": "10.7910/DVN/5P82QC",
+      "url": "https://doi.org/10.7910/DVN/5P82QC",
+      "note": "Dataset; analysis input hashes are recorded separately in project manifests"
+    },
+    "evidence_urls": [
+      "https://api.datacite.org/dois/10.7910/DVN/5P82QC"
+    ],
+    "overrides": [
+      "Current DataCite version 2.1 does not identify the version actually used in archived analyses."
+    ]
+  },
+  {
+    "key": "somin2025dataset",
+    "type": "article",
+    "fields": {
+      "author": "Somin, Shahar and Altshuler, Yaniv and Pentland, Alex",
+      "title": "Crypto-asset trading on top of Ethereum Blockchain comprehensive dataset",
+      "year": "2025",
+      "journal": "Scientific Data",
+      "doi": "10.1038/s41597-025-05662-w",
+      "url": "https://doi.org/10.1038/s41597-025-05662-w",
+      "volume": "12",
+      "number": "1",
+      "pages": "1407"
+    },
+    "verified_on": "2026-12-11",
+    "evidence_urls": [
+      "https://api.crossref.org/works/10.1038/s41597-025-05662-w",
+      "https://doi.org/10.1038/s41597-025-05662-w"
+    ],
+    "overrides": []
+  },
+  {
+    "key": "steinley2004ari",
+    "type": "article",
+    "fields": {
+      "author": "Steinley, Douglas",
+      "title": "Properties of the Hubert-Arabie Adjusted Rand Index",
+      "year": "2004",
+      "journal": "Psychological Methods",
+      "doi": "10.1037/1082-989x.9.3.386",
+      "url": "https://doi.org/10.1037/1082-989x.9.3.386",
+      "volume": "9",
+      "number": "3",
+      "pages": "386--396"
+    },
+    "verified_on": "2026-12-11",
+    "evidence_urls": [
+      "https://api.crossref.org/works/10.1037/1082-989X.9.3.386",
+      "https://doi.org/10.1037/1082-989x.9.3.386"
+    ],
+    "overrides": [
+      "Correct Crossref Arable transcription using MEDLINE/Europe PMC record 15355155."
+    ]
+  },
+  {
+    "key": "ordinal2025mixed",
+    "type": "article",
+    "fields": {
+      "author": "Szepannek, Gero and Aschenbruck, Rabea and Wilhelm, Adalbert",
+      "title": "Clustering large mixed-type data with ordinal variables",
+      "year": "2025",
+      "journal": "Advances in Data Analysis and Classification",
+      "doi": "10.1007/s11634-024-00595-5",
+      "url": "https://doi.org/10.1007/s11634-024-00595-5",
+      "volume": "19",
+      "number": "3",
+      "pages": "749--767"
+    },
+    "verified_on": "2026-12-11",
+    "evidence_urls": [
+      "https://api.crossref.org/works/10.1007/s11634-024-00595-5",
+      "https://doi.org/10.1007/s11634-024-00595-5"
+    ],
+    "overrides": []
+  },
+  {
+    "key": "tibshirani2005prediction",
+    "type": "article",
+    "fields": {
+      "author": "Tibshirani, Robert and Walther, Guenther",
+      "title": "Cluster Validation by Prediction Strength",
+      "year": "2005",
+      "journal": "Journal of Computational and Graphical Statistics",
+      "doi": "10.1198/106186005x59243",
+      "url": "https://doi.org/10.1198/106186005x59243",
+      "volume": "14",
+      "number": "3",
+      "pages": "511--528"
+    },
+    "verified_on": "2026-12-11",
+    "evidence_urls": [
+      "https://api.crossref.org/works/10.1198/106186005X59243",
+      "https://doi.org/10.1198/106186005x59243"
+    ],
+    "overrides": []
+  },
+  {
+    "key": "ullmann2023optimism",
+    "type": "article",
+    "fields": {
+      "author": "Ullmann, Theresa and Beer, Anna and Hünemörder, Maximilian and Seidl, Thomas and Boulesteix, Anne-Laure",
+      "title": "Over-optimistic evaluation and reporting of novel cluster algorithms: an illustrative study",
+      "year": "2023",
+      "journal": "Advances in Data Analysis and Classification",
+      "doi": "10.1007/s11634-022-00496-5",
+      "url": "https://doi.org/10.1007/s11634-022-00496-5",
+      "volume": "17",
+      "number": "1",
+      "pages": "211--238"
+    },
+    "verified_on": "2026-12-11",
+    "evidence_urls": [
+      "https://api.crossref.org/works/10.1007/s11634-022-00496-5",
+      "https://doi.org/10.1007/s11634-022-00496-5"
+    ],
+    "overrides": []
+  },
+  {
+    "key": "victor2020address",
+    "type": "inproceedings",
+    "fields": {
+      "author": "Victor, Friedhelm",
+      "title": "Address Clustering Heuristics for Ethereum",
+      "year": "2020",
+      "booktitle": "Financial Cryptography and Data Security",
+      "doi": "10.1007/978-3-030-51280-4_33",
+      "url": "https://doi.org/10.1007/978-3-030-51280-4_33",
+      "pages": "617--633",
+      "series": "Lecture Notes in Computer Science",
+      "volume": "12059",
+      "publisher": "Springer"
+    },
+    "verified_on": "2026-12-11",
+    "evidence_urls": [
+      "https://api.crossref.org/works/10.1007/978-3-030-51280-4_33",
+      "https://doi.org/10.1007/978-3-030-51280-4_33"
+    ],
+    "overrides": [
+      "Publisher chapter page confirms LNCS volume 12059."
+    ]
+  },
+  {
+    "key": "vinh2010information",
+    "type": "article",
+    "verified_on": "2026-12-11",
+    "fields": {
+      "author": "Vinh, Nguyen Xuan and Epps, Julien and Bailey, James",
+      "title": "Information Theoretic Measures for Clusterings Comparison: Variants, Properties, Normalization and Correction for Chance",
+      "journal": "Journal of Machine Learning Research",
+      "volume": "11",
+      "pages": "2837--2854",
+      "year": "2010",
+      "url": "https://jmlr.org/papers/v11/vinh10a.html"
+    },
+    "evidence_urls": [
+      "https://jmlr.org/papers/v11/vinh10a.html"
+    ],
+    "overrides": [
+      "No DOI inferred."
+    ]
+  },
+  {
+    "key": "vonluxburg2010stability",
+    "type": "article",
+    "fields": {
+      "author": "von Luxburg, Ulrike",
+      "title": "Clustering Stability: An Overview",
+      "year": "2010",
+      "journal": "Foundations and Trends in Machine Learning",
+      "doi": "10.1561/2200000008",
+      "url": "https://doi.org/10.1561/2200000008",
+      "volume": "2",
+      "number": "3",
+      "pages": "235--274"
+    },
+    "verified_on": "2026-12-11",
+    "evidence_urls": [
+      "https://api.crossref.org/works/10.1561/2200000008",
+      "https://doi.org/10.1561/2200000008"
+    ],
+    "overrides": [
+      "Normalize publisher trademark in journal title."
+    ]
+  }
+]

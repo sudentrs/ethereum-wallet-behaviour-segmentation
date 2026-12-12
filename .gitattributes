@@ -12,3 +12,11 @@ overleaf/IEEEtran.cls -text
 overleaf/figures_current/* -text
 results/** -text -whitespace
 paper/*.pdf -text
+
+# Preserve checksummed Week 0 records and official template bytes.
+docs/adac_week0/*.bib -text whitespace=trailing-space,space-before-tab,cr-at-eol
+docs/adac_week0/*.csv -text whitespace=trailing-space,space-before-tab,cr-at-eol
+docs/adac_week0/*.json -text whitespace=trailing-space,space-before-tab,cr-at-eol
+overleaf/adac_week0/*.tex text eol=lf
+overleaf/adac_week0/*.cls -text -diff -whitespace
+overleaf/adac_week0/*.bst -text -whitespace

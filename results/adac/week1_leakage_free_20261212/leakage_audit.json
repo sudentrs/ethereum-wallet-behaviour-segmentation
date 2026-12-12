@@ -1,0 +1,25 @@
+{
+  "primary_holdout_matches_archive": true,
+  "primary_evaluation_indices_sha256": "b351d4545299d35f9caed064bbeefc3ecbc98026a05883b6e86b1f3f1f8c2b84",
+  "all_training_evaluation_overlaps_zero": true,
+  "scaler_fit_rows_equal_model_fit_rows": true,
+  "evaluation_overlap_between_splits": [
+    [
+      50000,
+      1008,
+      1004
+    ],
+    [
+      1008,
+      50000,
+      1009
+    ],
+    [
+      1004,
+      1009,
+      50000
+    ]
+  ],
+  "independent_datasets": false,
+  "note": "Different randomly drawn holdouts reuse one cohort; models from different splits can train on each other's evaluation observations."
+}

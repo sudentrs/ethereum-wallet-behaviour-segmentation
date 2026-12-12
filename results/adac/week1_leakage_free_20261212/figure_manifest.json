@@ -1,0 +1,12 @@
+{
+  "source_sha256": "6edcf561d832cdde8ec2fec0bcfbe6535e8db30c850707e4f590d84c5a18715d",
+  "producer_sha256": "20b3196295bff2642e9b7b36a9887bf8e6f7d836ca7650f69578b26a1804061a",
+  "old_100k_sha256": "2782c71025d12a2a71044fabf05e48a2a64c3dd55fd51ac419160942074499d9",
+  "old_80pct_sha256": "c9203a073fabca7bb9d48636822aaf1daa38a71711f3a4ecfe2e059eb01ce5e3",
+  "outputs": {
+    "old_new_comparison.csv": "e8bf09c907288a648c7fbe067e3ba1917094c2962c703a7d0bfa42846fadfece",
+    "ari_distributions.png": "8cdf16dc16bdc4280889539cbab2f96d15a8fb0320069a6d515c70083fbac286",
+    "ari_distributions.svg": "b32c37057553ee7f34f12b4bc9de0a6ed2ac0a957a2c9a3bc68b41d0216f87e9"
+  },
+  "interpretation": "Descriptive perturbation distributions, not independent-data evidence or confidence intervals."
+}

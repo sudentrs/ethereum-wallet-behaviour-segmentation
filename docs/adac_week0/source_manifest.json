@@ -1,0 +1,172 @@
+{
+  "verified_on": "2026-12-11",
+  "baseline_commit": "7d1bb12",
+  "original_files": [
+    {
+      "path": "overleaf/main.tex",
+      "sha256": "08a48e78c0cba710f45bef413b4b0adffa270f79a1ef18a13918f288affe3639"
+    },
+    {
+      "path": "docs/adac_core_references.bib",
+      "sha256": "75314060f962c8215ca5346214a26d72903fecf3c12275c327ae3639d191c989"
+    },
+    {
+      "path": "overleaf/references.bib",
+      "sha256": "de3ff8107945fc6cc221fd17830d4b1c8b437066b47c8d93e923edbf0036589f"
+    },
+    {
+      "path": "docs/ADAC_LITERATURE_WORKING.md",
+      "sha256": "5ff6354866fddf51d2a7e3aa227a06dbc9651fae52ca462460024b5ae97f70ba"
+    },
+    {
+      "path": "docs/ADAC_WEEKLY_UPDATE_DRAFT.md",
+      "sha256": "bf4d128e723318670162e43a9a3abd225f5fac38889ef132ea8920307497543a"
+    },
+    {
+      "path": "overleaf/supplementary.tex",
+      "sha256": "7e6d4b2e5a991e6a07c82b7bea23bde28bada7261760668465e6abba02cbde5e"
+    },
+    {
+      "path": "paper/main.pdf",
+      "sha256": "1cf5ad9042e5db01e71719caaa8672d2bc464b80ef86e37b168dbe4b3228644a"
+    },
+    {
+      "path": "paper/Supplementary_Material.pdf",
+      "sha256": "540f26eed0c6f9ac2163caec915252bb56b5139a852a4910b1b086769fa5c7d7"
+    }
+  ],
+  "article_sources": [
+    {
+      "key": "ullmann2023optimism",
+      "doi": "10.1007/s11634-022-00496-5",
+      "url": "https://link.springer.com/article/10.1007/s11634-022-00496-5",
+      "html_sha256": "e40d4d307cdfaeb0814346bd4e96e8d5c5e91f1b1adb38753d77e2f91c692397",
+      "body_characters": 87808,
+      "full_body_available": true,
+      "review_scope": "Focused reading of introduction, methods/design, results/evaluation and conclusions; no replication or proof verification."
+    },
+    {
+      "key": "chacon2023minimum",
+      "doi": "10.1007/s11634-022-00491-w",
+      "url": "https://link.springer.com/article/10.1007/s11634-022-00491-w",
+      "html_sha256": "5d6eeb417212363b39e3265836cbfab856215c290bdaa8e6faf7547653386ddf",
+      "body_characters": 30061,
+      "full_body_available": true,
+      "review_scope": "Focused reading of introduction, methods/design, results/evaluation and conclusions; no replication or proof verification."
+    },
+    {
+      "key": "costa2023benchmarking",
+      "doi": "10.1007/s11634-022-00521-7",
+      "url": "https://link.springer.com/article/10.1007/s11634-022-00521-7",
+      "html_sha256": "6235eefd54ce205895a18a016d883c1310b56c2e0ff9cc9c24b49e0173bbee7e",
+      "body_characters": 69241,
+      "full_body_available": true,
+      "review_scope": "Focused reading of introduction, methods/design, results/evaluation and conclusions; no replication or proof verification."
+    },
+    {
+      "key": "lampainen2026incremental",
+      "doi": "10.1007/s11634-025-00661-6",
+      "url": "https://link.springer.com/article/10.1007/s11634-025-00661-6",
+      "html_sha256": "e06faa127b49dfa52f505774ade71c721efccb77ca17ed688c6df94cb758758e",
+      "body_characters": 79060,
+      "full_body_available": true,
+      "review_scope": "Focused reading of introduction, methods/design, results/evaluation and conclusions; no replication or proof verification."
+    },
+    {
+      "key": "grane2026robust",
+      "doi": "10.1007/s11634-026-00701-9",
+      "url": "https://link.springer.com/article/10.1007/s11634-026-00701-9",
+      "html_sha256": "bf38f57ca5be3ffbb4b30d152019537fc36b56f77a2d5d3e88f74b878f101394",
+      "body_characters": 107038,
+      "full_body_available": true,
+      "review_scope": "Focused reading of introduction, methods/design, results/evaluation and conclusions; no replication or proof verification."
+    },
+    {
+      "key": "ordinal2025mixed",
+      "doi": "10.1007/s11634-024-00595-5",
+      "url": "https://link.springer.com/article/10.1007/s11634-024-00595-5",
+      "html_sha256": "a27abe1be5cc7a7f7a71b055618dcad1e311d5ba2a3ec825cf628563e65c7c68",
+      "body_characters": 48921,
+      "full_body_available": true,
+      "review_scope": "Focused reading of introduction, methods/design, results/evaluation and conclusions; no replication or proof verification."
+    },
+    {
+      "key": "withoutpain2025",
+      "doi": "10.1007/s11634-025-00640-x",
+      "url": "https://link.springer.com/article/10.1007/s11634-025-00640-x",
+      "html_sha256": "f8c75007ff207862062852a758edfd456665ccf8e57561889e8461e0cc6fdc54",
+      "body_characters": 97384,
+      "full_body_available": true,
+      "review_scope": "Focused reading of introduction, methods/design, results/evaluation and conclusions; no replication or proof verification."
+    },
+    {
+      "key": "differentiable2026activity",
+      "doi": "10.1007/s11634-026-00671-y",
+      "url": "https://link.springer.com/article/10.1007/s11634-026-00671-y",
+      "html_sha256": "fc8f77a9d91f51b0fa0e751fba86d82040b55c3f44e861fe68451369c05c3c7a",
+      "body_characters": 95177,
+      "full_body_available": true,
+      "review_scope": "Focused reading of introduction, methods/design, results/evaluation and conclusions; no replication or proof verification."
+    },
+    {
+      "key": "aschenbruck2026initialization",
+      "doi": "10.1007/s11634-025-00639-4",
+      "url": "https://link.springer.com/article/10.1007/s11634-025-00639-4",
+      "html_sha256": "0521015715d5c820abe0a11ad9946eeedc1104c559bb142dcf7c369b9d33efbc",
+      "body_characters": 78772,
+      "full_body_available": true,
+      "review_scope": "Focused reading of introduction, methods/design, results/evaluation and conclusions; no replication or proof verification."
+    },
+    {
+      "key": "hennig2022comparison",
+      "doi": "10.1007/s11634-021-00478-z",
+      "url": "https://link.springer.com/article/10.1007/s11634-021-00478-z",
+      "html_sha256": "839cf5c64c0282c1d8ca049ea20c6caadb0c86931bceb82473bc592423b6f435",
+      "body_characters": 79114,
+      "full_body_available": true,
+      "review_scope": "Focused reading of introduction, methods/design, results/evaluation and conclusions; no replication or proof verification."
+    }
+  ],
+  "additional_primary_evidence": [
+    {
+      "cache_name": "guidelines.html",
+      "sha256": "44d7828e8d4247729ed9a3a6d76592df5415bcfec6d12a2024b2285cc83d6fc6"
+    },
+    {
+      "cache_name": "journal_home.html",
+      "sha256": "5169f76101ad40c06d8c33338a7e2f0c701408b98f9ae96a2e32e79ad621cd87"
+    },
+    {
+      "cache_name": "sabanci_databases.html",
+      "sha256": "e402caf5a1d4a908d5edf36a3f496477d0a9e3251a408c145ee67f2d44d978ac"
+    },
+    {
+      "cache_name": "datacite_cohort.json",
+      "sha256": "bb8d052c282e4d474f2d321930060c0cd1d234e75e7807b7496b66f3bc293092"
+    },
+    {
+      "cache_name": "benhur_crossref.json",
+      "sha256": "7bac3ad10e94afa78e88877525b728d954835b0bf2f5f5201c3cb521bff961ba"
+    },
+    {
+      "cache_name": "benhur_pdf.pdf",
+      "sha256": "e20c7f736d8acc176362cf453c92e4fcb8c0676a305663189fb3c5aeefb5fd73"
+    },
+    {
+      "cache_name": "pubmed_steinley_xml.json",
+      "sha256": "5f213167c19a8fbce46dbbdf45605ba6dc85c58e0145e5991f45808cba4de2e1"
+    },
+    {
+      "cache_name": "rjournal_mclust.html",
+      "sha256": "10d3d88be6c3b055dc8417d8a68b2f7117625622540d62afeb12bbdf2baadc1d"
+    },
+    {
+      "cache_name": "lampainen_pdf.pdf",
+      "sha256": "f9d1c4cd9f87df37a5816b772580380926f382548dd71efd548dc58c8818596c"
+    },
+    {
+      "cache_name": "bouguelia_pdf.pdf",
+      "sha256": "3ed5f11f007b0d9cfc2fc2d44e2a097e98fcac60666a281af346a208d96df4a3"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "verified_on": "2026-12-11",
+  "access_route": "https://bm.sabanciuniv.edu/databases-e-resources-1",
+  "source_url": "https://jcr.clarivate.com/jcr-jp/journal-profile?journal=ADV%20DATA%20ANAL%20CLASSI&year=2025",
+  "method": "Live browser search by journal title; ISSNs and JIF ranking table visually exposed in accessibility tree; table innerText also read.",
+  "journal": "Advances in Data Analysis and Classification",
+  "issn": "1862-5347",
+  "eissn": "1862-5355",
+  "index": "SCIE",
+  "jcr_data_year": 2025,
+  "jif": 2.1,
+  "category": "STATISTICS & PROBABILITY",
+  "rank": 35,
+  "category_count": 170,
+  "jif_quartile": "Q1",
+  "jif_percentile": 79.7,
+  "dataset_updated": "2026-10-14",
+  "historical": [
+    {
+      "year": 2024,
+      "rank": "71/169",
+      "quartile": "Q2",
+      "percentile": 58.3
+    },
+    {
+      "year": 2023,
+      "rank": "54/168",
+      "quartile": "Q2",
+      "percentile": 68.2
+    }
+  ],
+  "exclusions": "Not SJR or CiteScore; data year is distinct from access/release year. No credentials retained."
+}

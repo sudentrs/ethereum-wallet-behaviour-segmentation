@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "checked_subset_fits": 450,
+  "checked_reference_fits": 15,
+  "checked_scaler_training_sets": 93,
+  "primary_holdout_exact_match": true,
+  "all_reconstructed_training_evaluation_intersections_zero": true,
+  "scaler_parameters_recomputed_without_RobustScaler": true,
+  "maximum_scaler_center_error": 4.440892098500626e-16,
+  "maximum_scaler_scale_error": 1.1102230246251565e-16,
+  "ari_recomputed_from_integer_pair_counts": true,
+  "maximum_ari_recalculation_error": 2.220446049250313e-16,
+  "summary_tables_recalculated": true,
+  "pinned_matching_rows": 100,
+  "maximum_pinned_ari_difference": 0.0,
+  "pinned_values_equal_within_1e_minus12": true,
+  "independent_external_statistical_review": false,
+  "interpretation": "Separate computational audit by the same assistant; not an independent external review.",
+  "verifier_sha256": "c8123839903380c27b2a88ed1021c69b1bb1b3646cd8431f7dda564d654837fb"
+}

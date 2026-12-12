@@ -1,0 +1,34 @@
+source,original_key,verified_key,status,finding,evidence_url
+overleaf/main.tex,victor2020address,victor2020address,verified,Legacy DOI replaced by verified chapter DOI; main manuscript DOI already correct.,https://api.crossref.org/works/10.1007/978-3-030-51280-4_33
+overleaf/main.tex,beres2021blockchain,beres2021blockchain,verified,Identity and bibliographic fields matched to recorded evidence.,https://api.crossref.org/works/10.1109/DAPPS52256.2021.00013
+overleaf/main.tex,bonifazi2022userspectra,bonifazi2022userspectra,verified,Legacy extra authors removed; four-author publisher record agrees with current main paper.,https://api.crossref.org/works/10.1186/s40537-022-00586-3
+overleaf/main.tex,halkidi2001validation,halkidi2001validation,verified,Identity and bibliographic fields matched to recorded evidence.,https://api.crossref.org/works/10.1023/A%3A1012801612483
+overleaf/main.tex,liu2022stability,liu2022stability,verified,Identity and bibliographic fields matched to recorded evidence.,https://api.crossref.org/works/10.1002/wics.1575
+overleaf/main.tex,agarwal2021temporal,agarwal2021temporal,verified,Identity and bibliographic fields matched to recorded evidence.,https://api.crossref.org/works/10.1007/s41109-020-00338-3
+overleaf/main.tex,somin2025erc2022,somin2025erc2022,verified,Identity and bibliographic fields matched to recorded evidence.,https://api.datacite.org/dois/10.7910/DVN/5P82QC
+overleaf/main.tex,somin2025dataset,somin2025dataset,verified,Identity and bibliographic fields matched to recorded evidence.,https://api.crossref.org/works/10.1038/s41597-025-05662-w
+overleaf/main.tex,tedge2020,tedge2020,verified,"Legacy author list replaced by Lin, Wu, Yuan, Zheng; main manuscript initials already correct.",https://api.crossref.org/works/10.3389/fphy.2020.00204
+overleaf/main.tex,liang2018evolutionary,liang2018evolutionary,verified,Identity and bibliographic fields matched to recorded evidence.,https://api.crossref.org/works/10.1371/journal.pone.0202202
+overleaf/main.tex,hubert1985partitions,hubert1985partitions,verified,Identity and bibliographic fields matched to recorded evidence.,https://api.crossref.org/works/10.1007/BF01908075
+overleaf/main.tex,vinh2010information,vinh2010information,verified,Identity and bibliographic fields matched to recorded evidence.,https://jmlr.org/papers/v11/vinh10a.html
+overleaf/main.tex,kuhn1955hungarian,kuhn1955hungarian,verified,Identity and bibliographic fields matched to recorded evidence.,https://api.crossref.org/works/10.1002/nav.3800020109
+overleaf/main.tex,rousseeuw1987silhouettes,rousseeuw1987silhouettes,verified,Identity and bibliographic fields matched to recorded evidence.,https://api.crossref.org/works/10.1016/0377-0427%2887%2990125-7
+overleaf/main.tex,holm1979sequential,holm1979sequential,verified,Identity and bibliographic fields matched to recorded evidence.,https://www.jstor.org/stable/i412579
+overleaf/main.tex,cohen1960agreement,cohen1960agreement,verified,Identity and bibliographic fields matched to recorded evidence.,https://api.crossref.org/works/10.1177/001316446002000104
+docs/adac_core_references.bib,vonluxburg2010stability,vonluxburg2010stability,verified,Identity and bibliographic fields matched to recorded evidence.,https://api.crossref.org/works/10.1561/2200000008
+docs/adac_core_references.bib,benhur2002stability,benhur2002stability,verified,Added verified DOI; original PSB year 2002 retained despite Crossref December 2001 date.,https://psb.stanford.edu/psb-online/proceedings/psb02/benhur.pdf
+docs/adac_core_references.bib,lange2004stability,lange2004stability,verified,Identity and bibliographic fields matched to recorded evidence.,https://api.crossref.org/works/10.1162/089976604773717621
+docs/adac_core_references.bib,tibshirani2005prediction,tibshirani2005prediction,verified,Identity and bibliographic fields matched to recorded evidence.,https://api.crossref.org/works/10.1198/106186005X59243
+docs/adac_core_references.bib,hennig2007clusterwise,hennig2007clusterwise,verified,Identity and bibliographic fields matched to recorded evidence.,https://api.crossref.org/works/10.1016/j.csda.2006.11.025
+docs/adac_core_references.bib,hennig2015true,hennig2015true,verified,Missing volume 64 and pages 53--62 supplied.,https://api.crossref.org/works/10.1016/j.patrec.2015.04.009
+docs/adac_core_references.bib,steinley2004ari,steinley2004ari,verified,Arabie title checked against MEDLINE because Crossref has Arable transcription.,https://api.crossref.org/works/10.1037/1082-989X.9.3.386
+docs/adac_core_references.bib,meila2007comparison,meila2007comparison,verified,Identity and bibliographic fields matched to recorded evidence.,https://api.crossref.org/works/10.1016/j.jmva.2006.11.013
+overleaf/references.bib,bonifazi2022userspectra,bonifazi2022userspectra,verified,Legacy extra authors removed; four-author publisher record agrees with current main paper.,https://api.crossref.org/works/10.1186/s40537-022-00586-3
+overleaf/references.bib,liang2018evolutionary,liang2018evolutionary,verified,Identity and bibliographic fields matched to recorded evidence.,https://api.crossref.org/works/10.1371/journal.pone.0202202
+overleaf/references.bib,tedge2020,tedge2020,verified,"Legacy author list replaced by Lin, Wu, Yuan, Zheng; main manuscript initials already correct.",https://api.crossref.org/works/10.3389/fphy.2020.00204
+overleaf/references.bib,functionalbitcoin2023,functionalbitcoin2023,verified,Missing legacy authors supplied from Crossref.,https://api.crossref.org/works/10.1016/j.csda.2022.107687
+overleaf/references.bib,victor2020address,victor2020address,verified,Legacy DOI replaced by verified chapter DOI; main manuscript DOI already correct.,https://api.crossref.org/works/10.1007/978-3-030-51280-4_33
+overleaf/references.bib,beres2021blockchain,beres2021blockchain,verified,Identity and bibliographic fields matched to recorded evidence.,https://api.crossref.org/works/10.1109/DAPPS52256.2021.00013
+overleaf/references.bib,shen2023ethident,,quarantined,Inconsistent IEEE/Ethident entry; DOI 404; not equivalent to the real Shen et al. 2021 chapter.,https://api.crossref.org/works/10.1109/TIFS.2023.3240181
+overleaf/references.bib,agarwal2020temporal,agarwal2021temporal,verified,Duplicate preprint superseded by published agarwal2021temporal; full given names corrected.,https://api.crossref.org/works/10.1007/s41109-020-00338-3
+overleaf/references.bib,halkidi2001validation,halkidi2001validation,verified,Identity and bibliographic fields matched to recorded evidence.,https://api.crossref.org/works/10.1023/A%3A1012801612483

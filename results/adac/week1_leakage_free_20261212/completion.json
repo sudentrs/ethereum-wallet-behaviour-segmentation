@@ -1,0 +1,15 @@
+{
+  "complete": true,
+  "subset_fits": 450,
+  "reference_fits": 15,
+  "runtime_seconds_this_invocation": 408.37480709998636,
+  "outputs": {
+    "ari_summary.csv": "afc7bee8a46eb379a1faab86104461fa346e7216144064ef271f47c46f57ca63",
+    "input_audit.json": "bf6e6b099dd51697bcc5d984949f1ec82b45e1d3c68ae6bdeb0d74452895c071",
+    "leakage_audit.json": "5ec17e9468cd14826f8733ead933935362a4c39a62cb1b4d3fb6930731b92489",
+    "reference_diagnostics.csv": "a145d69199a57c0f982e47962a2a497be0bcb8e2b35a3ec5c6a9c0f0bf88fbb0",
+    "scaler_audit.csv": "e5c892ffffdda50cb2420ed9cf1a227b903793245133abdbc534984286173469",
+    "settings.json": "9f5b665f739fe46e59973589d0f79d01f247da6830faff30d43ca0d7157a2817",
+    "subset_refit_ari.csv": "6edcf561d832cdde8ec2fec0bcfbe6535e8db30c850707e4f590d84c5a18715d"
+  }
+}

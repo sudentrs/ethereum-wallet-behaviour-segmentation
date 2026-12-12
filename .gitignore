@@ -163,3 +163,15 @@ desktop.ini
 /src/validation/filter_eoa_only_features.py
 /src/validation/run_paper_process_remaining_analyses.py
 /src/validation/select_full_eoa_temporal_signal_k.py
+
+# Compact Week 1 ADAC records; local matrices and prediction caches stay excluded.
+!/results/adac/
+/results/adac/*
+!/results/adac/week1_leakage_free_20261212/
+/results/adac/week1_leakage_free_20261212/*
+!/results/adac/week1_leakage_free_20261212/*.csv
+!/results/adac/week1_leakage_free_20261212/*.json
+!/results/adac/week1_leakage_free_20261212/*.md
+!/results/adac/week1_leakage_free_20261212/COMPLETE
+!/results/adac/week1_leakage_free_20261212/*.png
+!/results/adac/week1_leakage_free_20261212/*.svg
