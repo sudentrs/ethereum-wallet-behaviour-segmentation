@@ -1,0 +1,23 @@
+test_holdout_extreme_does_not_change_other_predictions (test_adac_refit.LeakageFreeRefitTests.test_holdout_extreme_does_not_change_other_predictions) ... ok
+test_overlap_is_rejected (test_adac_refit.LeakageFreeRefitTests.test_overlap_is_rejected) ... ok
+test_perfect_agreement_with_permuted_labels (test_adac_stability.PredictionStrengthTests.test_perfect_agreement_with_permuted_labels) ... ok
+test_singleton_is_undefined (test_adac_stability.PredictionStrengthTests.test_singleton_is_undefined) ... ok
+test_split_pairs_have_zero_strength (test_adac_stability.PredictionStrengthTests.test_split_pairs_have_zero_strength) ... ok
+test_archived_holdout_mismatch_is_rejected (test_adac_week1.Week1RefitTests.test_archived_holdout_mismatch_is_rejected) ... ok
+test_chunked_membership_check_preserves_feature_order (test_adac_week1.Week1RefitTests.test_chunked_membership_check_preserves_feature_order) ... ok
+test_cross_chunk_duplicate_is_rejected (test_adac_week1.Week1RefitTests.test_cross_chunk_duplicate_is_rejected) ... ok
+test_invalid_indices_fail_before_fitting (test_adac_week1.Week1RefitTests.test_invalid_indices_fail_before_fitting) ... ok
+test_one_scaler_can_be_reused_across_k_without_changing_results (test_adac_week1.Week1RefitTests.test_one_scaler_can_be_reused_across_k_without_changing_results) ... ok
+test_pair_count_audit_has_hand_calculated_negative_ari (test_adac_week1.Week1RefitTests.test_pair_count_audit_has_hand_calculated_negative_ari) ... ok
+test_training_only_scaler_ignores_extreme_holdout (test_adac_week1.Week1RefitTests.test_training_only_scaler_ignores_extreme_holdout) ... ok
+test_direct_density_matches_scipy_reference_for_all_four_families (test_adac_week2.Week2Tests.test_direct_density_matches_scipy_reference_for_all_four_families) ... ok
+test_full_pooled_rank_can_hide_an_affine_subset (test_adac_week2.Week2Tests.test_full_pooled_rank_can_hide_an_affine_subset) ... ok
+test_non_positive_definite_covariance_fails (test_adac_week2.Week2Tests.test_non_positive_definite_covariance_fails) ... ok
+test_parameter_counts_include_means_weights_and_covariances (test_adac_week2.Week2Tests.test_parameter_counts_include_means_weights_and_covariances) ... ok
+test_selection_uses_lower_bic_without_forcing_k3 (test_adac_week2.Week2Tests.test_selection_uses_lower_bic_without_forcing_k3) ... ok
+test_shared_evaluation_excludes_every_training_sample (test_adac_week2.Week2Tests.test_shared_evaluation_excludes_every_training_sample) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 2.586s
+
+OK

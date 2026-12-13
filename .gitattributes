@@ -20,3 +20,6 @@ docs/adac_week0/*.json -text whitespace=trailing-space,space-before-tab,cr-at-eo
 overleaf/adac_week0/*.tex text eol=lf
 overleaf/adac_week0/*.cls -text -diff -whitespace
 overleaf/adac_week0/*.bst -text -whitespace
+
+# Keep the checksummed Week 2 report bytes identical across Git checkouts.
+docs/adac_week2/*.md -text whitespace=trailing-space,space-before-tab,cr-at-eol

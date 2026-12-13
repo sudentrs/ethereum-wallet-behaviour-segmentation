@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "checked_grid_fits": 200,
+  "checked_successful_fits": 206,
+  "checked_scalers": 3,
+  "all_training_evaluation_intersections_zero": true,
+  "sample_k3_comparators_reproduced": true,
+  "maximum_scaler_parameter_error": 0.0,
+  "maximum_direct_log_density_error": 3.999404185606181e-08,
+  "maximum_recalculated_bic_error": 1.9137747585773468e-05,
+  "maximum_recalculated_ari_error": 1.6653345369377348e-16,
+  "maximum_effective_count_error": 5.1171809900552034e-08,
+  "maximum_min_eigenvalue_error": 4.440892098500626e-16,
+  "selection_recalculated": true,
+  "implementation": "Direct Cholesky Gaussian densities, explicit parameter counts, integer-pair ARI, direct NumPy quantiles.",
+  "independent_external_statistical_review": false,
+  "verifier_sha256": "be6c5dc0dbb161566eb8bb754b582fcdd56c88eccc289a669744511c92e8e93f"
+}

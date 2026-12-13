@@ -1,0 +1,11 @@
+{
+  "grid_fits": 200,
+  "conditional_initialization_fits": 6,
+  "successful": 206,
+  "failed": 0,
+  "converged": 206,
+  "fitting_complete": true,
+  "computational_audit_complete": true,
+  "independent_external_review": false,
+  "audited_successful_fits": 206
+}

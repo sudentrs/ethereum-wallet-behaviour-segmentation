@@ -1,0 +1,7 @@
+{
+  "producer_sha256": "f843658c4fd40cd5cbf0247a6542a9f422d3a040486c0033ae0683df64d1e039",
+  "figures": {
+    "full_covariance_bic.png": "4c4236c066578317a4ebee8105bad4bb347bef3692a3c65ce1fbd89a2577363d",
+    "primary_bic_sensitivity.png": "ebe1785200203798af74498de20e49a308a9c81f7f3638ac76cb5a91f80f9e45"
+  }
+}

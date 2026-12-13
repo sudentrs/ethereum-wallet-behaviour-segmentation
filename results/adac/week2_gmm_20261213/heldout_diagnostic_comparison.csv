@@ -1,0 +1,6 @@
+sample,reg_covar,bic_winner_id,bic_winner_evaluation_mean,maximum_evaluation_density_id,maximum_evaluation_mean,same_winner
+0,1e-06,grid_s0_r1e-06_k8_full_seed492,13.429661195797884,grid_s0_r1e-06_k8_full_seed492,13.429661195797884,True
+0,1e-05,grid_s0_r1e-05_k10_full_seed492,11.9232697606494,grid_s0_r1e-05_k10_full_seed492,11.9232697606494,True
+0,0.0001,grid_s0_r0.0001_k10_full_seed492,9.919518180963609,grid_s0_r0.0001_k10_full_seed492,9.919518180963609,True
+1,1e-05,grid_s1_r1e-05_k10_full_seed492,11.817014884541654,grid_s1_r1e-05_k10_full_seed492,11.817014884541654,True
+2,1e-05,grid_s2_r1e-05_k10_full_seed492,11.931844479220333,grid_s2_r1e-05_k10_full_seed492,11.931844479220333,True

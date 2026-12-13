@@ -1,0 +1,47 @@
+{
+  "protocol_sha256": "5ca6b57fcf06d5904b4e3d58a8ae21786440643ac376f2aa396f5f757dbe4e50",
+  "script_sha256": "79c68072dd6e5a36505582a8104675a4eec7aaad910c7e404b9020c4685941fc",
+  "ks": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "covariances": [
+    "spherical",
+    "diag",
+    "tied",
+    "full"
+  ],
+  "primary_regularizations": [
+    1e-06,
+    1e-05,
+    0.0001
+  ],
+  "sample_seeds": [
+    74110,
+    74111,
+    74112
+  ],
+  "secondary_regularization": 1e-05,
+  "n_init": 5,
+  "max_iter": 300,
+  "tol": 0.001,
+  "optimizer_seed": 492,
+  "additional_optimizer_seeds": [
+    493,
+    494
+  ],
+  "threads": 3,
+  "python": "3.12.3",
+  "numpy": "1.26.4",
+  "pandas": "2.3.1",
+  "scipy": "1.13.1",
+  "sklearn": "1.8.0"
+}

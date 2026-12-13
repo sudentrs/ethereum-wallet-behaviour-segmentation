@@ -175,3 +175,14 @@ desktop.ini
 !/results/adac/week1_leakage_free_20261212/COMPLETE
 !/results/adac/week1_leakage_free_20261212/*.png
 !/results/adac/week1_leakage_free_20261212/*.svg
+
+# Compact Week 2 GMM records; model parameters and address-level caches stay local.
+!/results/adac/week2_gmm_20261213/
+/results/adac/week2_gmm_20261213/*
+!/results/adac/week2_gmm_20261213/*.csv
+!/results/adac/week2_gmm_20261213/*.json
+!/results/adac/week2_gmm_20261213/*.md
+!/results/adac/week2_gmm_20261213/COMPLETE
+!/results/adac/week2_gmm_20261213/*.png
+!/results/adac/week2_gmm_20261213/*.svg
+!/results/adac/week2_gmm_20261213/tests_output.txt

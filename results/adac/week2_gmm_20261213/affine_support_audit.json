@@ -1,0 +1,45 @@
+{
+  "formula": "in_active_day_ratio + out_active_day_ratio - both_active_day_ratio = 1",
+  "absolute_tolerance": 1e-12,
+  "inspection": "Additional exploratory support diagnostic; not a globally exact identity.",
+  "rank_method": "NumPy matrix_rank on column-centered arrays, using its default SVD tolerance.",
+  "cohort": {
+    "rows": 2508997,
+    "on_direction_plane": 2407248,
+    "direction_score_zero": 12095,
+    "outside_zero_and_one": 89654,
+    "fraction_on_direction_plane": 0.9594463444954299
+  },
+  "samples": [
+    {
+      "sample": 0,
+      "rows": 100000,
+      "on_direction_plane": 95967,
+      "direction_score_zero": 468,
+      "outside_zero_and_one": 3565,
+      "fraction_on_direction_plane": 0.95967,
+      "centered_rank_15": 15,
+      "on_plane_centered_rank": 14
+    },
+    {
+      "sample": 1,
+      "rows": 100000,
+      "on_direction_plane": 95998,
+      "direction_score_zero": 474,
+      "outside_zero_and_one": 3528,
+      "fraction_on_direction_plane": 0.95998,
+      "centered_rank_15": 15,
+      "on_plane_centered_rank": 14
+    },
+    {
+      "sample": 2,
+      "rows": 100000,
+      "on_direction_plane": 95962,
+      "direction_score_zero": 491,
+      "outside_zero_and_one": 3547,
+      "fraction_on_direction_plane": 0.95962,
+      "centered_rank_15": 15,
+      "on_plane_centered_rank": 14
+    }
+  ]
+}
