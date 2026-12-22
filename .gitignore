@@ -186,3 +186,6 @@ desktop.ini
 !/results/adac/week2_gmm_20261213/*.png
 !/results/adac/week2_gmm_20261213/*.svg
 !/results/adac/week2_gmm_20261213/tests_output.txt
+
+# Compact Week 3 stability records.
+!/results/adac/week3_stability/

@@ -1,0 +1,33 @@
+{
+  "matrix_sha256": "8d294f4c54eb837549db76daf73fcb03ba4973a94a363c876f41fed693e3a20e",
+  "features": [
+    "active_days_observed",
+    "activity_span_days",
+    "activity_density",
+    "total_tx",
+    "avg_daily_tx_count",
+    "max_daily_tx_count",
+    "std_daily_tx_count",
+    "in_active_days",
+    "out_active_days",
+    "both_active_days",
+    "in_active_day_ratio",
+    "out_active_day_ratio",
+    "both_active_day_ratio",
+    "in_out_day_balance",
+    "tx_count_cv",
+    "tx_concentration_ratio"
+  ],
+  "sklearn": "1.8.0",
+  "repeats_per_sample_and_k": 100,
+  "sample_index_hashes": {
+    "74110": "23c882e52b9a9961013bd632c504b083486a6a885424dcde9f16098580fbefdf",
+    "74111": "2a959a840c2059b6f9ba158f0e03bafcf560b5c4e19fb7e5bfa892843d38efc1",
+    "74112": "d82f1bca737a20d611bd3933c710a378a2eb88e544b891981bcc426d239ed8c3"
+  },
+  "sample_overlap": {
+    "74110/74111": 3988,
+    "74110/74112": 3868,
+    "74111/74112": 4087
+  }
+}

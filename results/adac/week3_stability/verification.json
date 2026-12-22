@@ -1,0 +1,10 @@
+{
+  "bootstrap_scores": 6000,
+  "split_pairs": 1500,
+  "archived_max_abs_difference": {
+    "jaccard": 0.0,
+    "forward": 0.0
+  },
+  "archived_network_hashes_checked": true,
+  "archived_holm_300_recalculated": true
+}
