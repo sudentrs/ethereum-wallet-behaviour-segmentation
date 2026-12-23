@@ -1,0 +1,18 @@
+{
+  "features_sha256": "7651023a9493f1dae1004f19a330182412c4a0eccbc643084cdb0daba4f1b6f5",
+  "cohort_sha256": "01c9cebe456e3a2cabc9e50aa74be99e094477d746012d2163d553fd2c7c6472",
+  "archive_labels_sha256": "efb7359b926ceaa3497a2aa16c318b95919c22d7592a4e5649493dc472e633e4",
+  "transformed_matrix_sha256": "8d294f4c54eb837549db76daf73fcb03ba4973a94a363c876f41fed693e3a20e",
+  "evaluation_indices_sha256": "b351d4545299d35f9caed064bbeefc3ecbc98026a05883b6e86b1f3f1f8c2b84",
+  "archive_reference": "original full-cohort MiniBatchKMeans; saw evaluation features",
+  "lloyd_reference": "full non-evaluation pool; train-only robust scaling; seed 492",
+  "optimizer": "sklearn KMeans algorithm=lloyd n_init=10 max_iter=300",
+  "seeds": [
+    492,
+    493,
+    494
+  ],
+  "subset_count": 30,
+  "subset_size": 100000,
+  "threads": 3
+}
