@@ -1,0 +1,59 @@
+{
+  "sample_seeds": [
+    74110,
+    74111,
+    74112
+  ],
+  "rows_per_sample": {
+    "prediction": 500,
+    "jaccard": 2000
+  },
+  "python": "3.11.5",
+  "numpy": "1.26.4",
+  "pandas": "2.3.1",
+  "scipy": "1.13.1",
+  "sklearn": "1.8.0",
+  "script_sha256": {
+    "adac_week3_lloyd.py": "b6391e835a130f9f8b46d8615661538f65f86e06d28dee3d9da7f29e52a94aa9",
+    "summarize_adac_week3_lloyd.py": "f139a75f13cba243fcf08c5dbfdfcc58d0dbb6e5965152111a558730936f2a28",
+    "audit_adac_week3_lloyd.py": "191c336a9dbc6dd62b64896b0e653b6e83a2c68e31cb3ba30c8c4fdbefe6bdb1",
+    "plot_adac_week3_lloyd.py": "cd993c318a49847c4dc37ad34dae08904108805f45652131cf3f7a7daf94f102"
+  },
+  "outputs_sha256": {
+    "sample_74110\\settings.json": "1c9a55666b1e9285de30056e4f17f623c5cf0fdce12de3437f857770a5f7a6c8",
+    "sample_74110\\jaccard.csv": "1e9a29d1af28145adb1c7c2fceb2d1e9109b9d67c62ba60461ef97dd5d3a8af8",
+    "sample_74110\\prediction_strength.csv": "2fb0423af2f8e8fbc845d6a93bddc14885d5bf07ff0b99772a63100dcd41e087",
+    "sample_74110\\reference_matches.csv": "28400b198ceca95668700eb46bb024b964293ec164ecc19e36e5777e72f7a6d2",
+    "sample_74110\\paired_jaccard.csv": "478233ac0c3f60775bbcbf6081d36327d28e8227ad89eb7ba302d8df9677b832",
+    "sample_74110\\paired_prediction_strength.csv": "a868840acf6e3b0b80b784bc6a0fcae227a6e0e5044cd1312d9bf28132773042",
+    "sample_74110\\paired_summary.csv": "ac1ee1055c999e53f17a12dbd6718dfa8963950c98e9189fdd5ed99d52c9cf3d",
+    "sample_74110\\COMPLETE": "5e1f8562208322ba8dbd7567515383ac6ebf909de2eca4b674a5bfa781adcae4",
+    "sample_74110\\summary_COMPLETE": "5e1f8562208322ba8dbd7567515383ac6ebf909de2eca4b674a5bfa781adcae4",
+    "sample_74110\\score_audit.json": "33ea2fe298a0c9d34cf5d36a11306917f18c5e8f4e6e1c40ef4925282c2a0661",
+    "sample_74111\\settings.json": "952ab4e9960badb58c2d16aa6f14c44ea475bf4009b9e279a1d9340a19458887",
+    "sample_74111\\jaccard.csv": "314691e42c203dbcb3d539cd3ad4555145d3b3188da47a9ec1d5c0d739ee6e87",
+    "sample_74111\\prediction_strength.csv": "d12699e3d153785bf196e8b56502c990db5d3e82ae5d3c2300d2848dacaddbae",
+    "sample_74111\\reference_matches.csv": "40a757bd3e154aea335d96deeb8508cf66b71db9755deb16b8852e328a278fc7",
+    "sample_74111\\paired_jaccard.csv": "397c7e23d38c0842f01250e86f131be98d2342e6e2692c54ad4db42e98fb5d35",
+    "sample_74111\\paired_prediction_strength.csv": "bf5ad9cd0796f52ae6870105647a9699e40687546461e4a061ae7e7c94b22715",
+    "sample_74111\\paired_summary.csv": "629159118ff710dd3d77a07235520af227bdd47e2c1ae2eb851f5fcbf8142985",
+    "sample_74111\\COMPLETE": "5e1f8562208322ba8dbd7567515383ac6ebf909de2eca4b674a5bfa781adcae4",
+    "sample_74111\\summary_COMPLETE": "5e1f8562208322ba8dbd7567515383ac6ebf909de2eca4b674a5bfa781adcae4",
+    "sample_74111\\score_audit.json": "80b934013a580213ae0541dfde6b7ff7327a20bba7d696126cebc0ec447ed627",
+    "sample_74112\\settings.json": "6bda815b33416ee6aba5f4b5705af7e6a55f7a81fa97e690c3bda9824a043a42",
+    "sample_74112\\jaccard.csv": "0a8f3d711e617d02a556c3a8550f788ebd81ca4bdedd4d24c81f1fc15c87b5fe",
+    "sample_74112\\prediction_strength.csv": "7af52fc9933fb6c122cad2035aaca9bae2df5e38c2cfa804abb2892dfa62f3ac",
+    "sample_74112\\reference_matches.csv": "5c2af7355192953e97b8715f5030625c222b9d79540479caff57ded1bd9764be",
+    "sample_74112\\paired_jaccard.csv": "c942032b48360e43a1e32173cb211bc6edb376cf27ab2f027785e241b83bccb3",
+    "sample_74112\\paired_prediction_strength.csv": "9cd793e01fe6ca45f5d4ca6f2caba609d30d6cd6012ad5f0b9b00a93f41fde0c",
+    "sample_74112\\paired_summary.csv": "69bb8217f22495c422cb15264355672e00cf6abf52e0657d6620a31841dadeb4",
+    "sample_74112\\COMPLETE": "5e1f8562208322ba8dbd7567515383ac6ebf909de2eca4b674a5bfa781adcae4",
+    "sample_74112\\summary_COMPLETE": "5e1f8562208322ba8dbd7567515383ac6ebf909de2eca4b674a5bfa781adcae4",
+    "sample_74112\\score_audit.json": "9f83a8c7e23edad4e383e494a64f57537b2969d1164362412999af5ad3f2edbd",
+    "all_paired_prediction_strength.csv": "8438a533d80c9a8ed0b7046315056bf6e5fc87abb5047e0378a41c492502987f",
+    "all_paired_jaccard.csv": "22269ce9e65f2a6a1811dc164956e91df09006f600b40e39b4626f73e2e9df37",
+    "all_paired_summary.csv": "2cb084673b3954efe9eb4dc59ea26ad31c00e0785d330dc7c7ca1ef25856b259",
+    "all_reference_matches.csv": "e88280346520da5620cbae8e08772e7299541a7e271dcde1c611f5b9b6701a94"
+  },
+  "note": "No raw wallet features, individual wallet IDs, fitted models or prediction caches are included."
+}

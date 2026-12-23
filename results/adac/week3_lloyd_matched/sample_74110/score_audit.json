@@ -1,0 +1,84 @@
+{
+  "passed": true,
+  "audited": [
+    {
+      "sample_seed": 74110,
+      "k": 2,
+      "algorithm": "minibatch",
+      "max_jaccard_error": 0.0,
+      "forward_error": 0.0,
+      "reverse_error": 0.0,
+      "reference_iterations": 5,
+      "bootstrap_iterations": 4,
+      "train_iterations": 5,
+      "test_iterations": 7,
+      "iteration_cap": 200
+    },
+    {
+      "sample_seed": 74110,
+      "k": 2,
+      "algorithm": "lloyd",
+      "max_jaccard_error": 1.1102230246251565e-16,
+      "forward_error": 0.0,
+      "reverse_error": 0.0,
+      "reference_iterations": 43,
+      "bootstrap_iterations": 18,
+      "train_iterations": 69,
+      "test_iterations": 34,
+      "iteration_cap": 300
+    },
+    {
+      "sample_seed": 74110,
+      "k": 3,
+      "algorithm": "minibatch",
+      "max_jaccard_error": 1.1102230246251565e-16,
+      "forward_error": 0.0,
+      "reverse_error": 0.0,
+      "reference_iterations": 5,
+      "bootstrap_iterations": 2,
+      "train_iterations": 10,
+      "test_iterations": 7,
+      "iteration_cap": 200
+    },
+    {
+      "sample_seed": 74110,
+      "k": 3,
+      "algorithm": "lloyd",
+      "max_jaccard_error": 1.1102230246251565e-16,
+      "forward_error": 1.1102230246251565e-16,
+      "reverse_error": 1.1102230246251565e-16,
+      "reference_iterations": 13,
+      "bootstrap_iterations": 12,
+      "train_iterations": 18,
+      "test_iterations": 12,
+      "iteration_cap": 300
+    },
+    {
+      "sample_seed": 74110,
+      "k": 6,
+      "algorithm": "minibatch",
+      "max_jaccard_error": 5.551115123125783e-17,
+      "forward_error": 5.551115123125783e-17,
+      "reverse_error": 0.0,
+      "reference_iterations": 3,
+      "bootstrap_iterations": 4,
+      "train_iterations": 9,
+      "test_iterations": 5,
+      "iteration_cap": 200
+    },
+    {
+      "sample_seed": 74110,
+      "k": 6,
+      "algorithm": "lloyd",
+      "max_jaccard_error": 1.1102230246251565e-16,
+      "forward_error": 0.0,
+      "reverse_error": 0.0,
+      "reference_iterations": 22,
+      "bootstrap_iterations": 41,
+      "train_iterations": 37,
+      "test_iterations": 28,
+      "iteration_cap": 300
+    }
+  ],
+  "method": "recomputed replicate 0 scores via explicit set intersections and pair counts; not external review"
+}

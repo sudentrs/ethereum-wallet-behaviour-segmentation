@@ -1,0 +1,84 @@
+{
+  "passed": true,
+  "audited": [
+    {
+      "sample_seed": 74112,
+      "k": 2,
+      "algorithm": "minibatch",
+      "max_jaccard_error": 0.0,
+      "forward_error": 0.0,
+      "reverse_error": 0.0,
+      "reference_iterations": 4,
+      "bootstrap_iterations": 2,
+      "train_iterations": 4,
+      "test_iterations": 4,
+      "iteration_cap": 200
+    },
+    {
+      "sample_seed": 74112,
+      "k": 2,
+      "algorithm": "lloyd",
+      "max_jaccard_error": 0.0,
+      "forward_error": 0.0,
+      "reverse_error": 0.0,
+      "reference_iterations": 14,
+      "bootstrap_iterations": 17,
+      "train_iterations": 26,
+      "test_iterations": 19,
+      "iteration_cap": 300
+    },
+    {
+      "sample_seed": 74112,
+      "k": 3,
+      "algorithm": "minibatch",
+      "max_jaccard_error": 0.0,
+      "forward_error": 0.0,
+      "reverse_error": 0.0,
+      "reference_iterations": 4,
+      "bootstrap_iterations": 4,
+      "train_iterations": 4,
+      "test_iterations": 7,
+      "iteration_cap": 200
+    },
+    {
+      "sample_seed": 74112,
+      "k": 3,
+      "algorithm": "lloyd",
+      "max_jaccard_error": 0.0,
+      "forward_error": 0.0,
+      "reverse_error": 0.0,
+      "reference_iterations": 18,
+      "bootstrap_iterations": 16,
+      "train_iterations": 17,
+      "test_iterations": 21,
+      "iteration_cap": 300
+    },
+    {
+      "sample_seed": 74112,
+      "k": 6,
+      "algorithm": "minibatch",
+      "max_jaccard_error": 1.1102230246251565e-16,
+      "forward_error": 5.551115123125783e-17,
+      "reverse_error": 0.0,
+      "reference_iterations": 4,
+      "bootstrap_iterations": 3,
+      "train_iterations": 4,
+      "test_iterations": 4,
+      "iteration_cap": 200
+    },
+    {
+      "sample_seed": 74112,
+      "k": 6,
+      "algorithm": "lloyd",
+      "max_jaccard_error": 1.1102230246251565e-16,
+      "forward_error": 1.1102230246251565e-16,
+      "reverse_error": 0.0,
+      "reference_iterations": 17,
+      "bootstrap_iterations": 19,
+      "train_iterations": 22,
+      "test_iterations": 19,
+      "iteration_cap": 300
+    }
+  ],
+  "method": "recomputed replicate 0 scores via explicit set intersections and pair counts; not external review"
+}

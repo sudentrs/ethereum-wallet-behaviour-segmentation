@@ -1,0 +1,20 @@
+{
+  "matrix_sha256": "8d294f4c54eb837549db76daf73fcb03ba4973a94a363c876f41fed693e3a20e",
+  "week3_settings_sha256": "58650f6ca3e90f2867026c4f5e0fc0de7ce37526d9cd8bd809e4e1e122051695",
+  "samples": [
+    74111
+  ],
+  "ks": [
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "repeats": 100,
+  "threads": 3,
+  "sklearn": "1.8.0",
+  "model": "KMeans algorithm=lloyd n_init=10 max_iter=300 random_state=492",
+  "scaling": "independent robust scaler per sample, bootstrap and half; shared across k for identical rows",
+  "draw_seed": "75000+replicate; bootstrap draw precedes half-split permutation"
+}
