@@ -189,3 +189,11 @@ desktop.ini
 
 # Compact Week 3 stability records.
 !/results/adac/week3_stability/
+
+# Week 4 manuscript figure and plotted values.
+!/results/adac/week4_protocol/
+/results/adac/week4_protocol/*
+!/results/adac/week4_protocol/stability_ladder.pdf
+!/results/adac/week4_protocol/stability_ladder.png
+!/results/adac/week4_protocol/stability_ladder.svg
+!/results/adac/week4_protocol/stability_ladder_values.csv

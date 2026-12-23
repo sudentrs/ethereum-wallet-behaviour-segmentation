@@ -1,0 +1,255 @@
+panel,layer,series,observation,metric,value,source,source_column
+A,1,Annual seed pairs,492.0/493.0,ARI,0.9292604140618927,results/year_end_2022_count_cohort/annual/annual_seed_stability.csv,ari
+A,1,Annual seed pairs,492.0/494.0,ARI,0.9707106704046392,results/year_end_2022_count_cohort/annual/annual_seed_stability.csv,ari
+A,1,Annual seed pairs,493.0/494.0,ARI,0.9076981969638888,results/year_end_2022_count_cohort/annual/annual_seed_stability.csv,ari
+A,2,MiniBatch 100k,0,ARI,0.6205282015534549,results/adac/week1_leakage_free_20261212/subset_refit_ari.csv,ari
+A,2,MiniBatch 100k,1,ARI,0.6120505832665328,results/adac/week1_leakage_free_20261212/subset_refit_ari.csv,ari
+A,2,MiniBatch 100k,2,ARI,0.6771388002824776,results/adac/week1_leakage_free_20261212/subset_refit_ari.csv,ari
+A,2,MiniBatch 100k,3,ARI,0.624597080624899,results/adac/week1_leakage_free_20261212/subset_refit_ari.csv,ari
+A,2,MiniBatch 100k,4,ARI,0.8391094282701068,results/adac/week1_leakage_free_20261212/subset_refit_ari.csv,ari
+A,2,MiniBatch 100k,5,ARI,0.7926219425462825,results/adac/week1_leakage_free_20261212/subset_refit_ari.csv,ari
+A,2,MiniBatch 100k,6,ARI,0.6827704894755324,results/adac/week1_leakage_free_20261212/subset_refit_ari.csv,ari
+A,2,MiniBatch 100k,7,ARI,0.6671774076021392,results/adac/week1_leakage_free_20261212/subset_refit_ari.csv,ari
+A,2,MiniBatch 100k,8,ARI,0.6815550666368458,results/adac/week1_leakage_free_20261212/subset_refit_ari.csv,ari
+A,2,MiniBatch 100k,9,ARI,0.8083730027449632,results/adac/week1_leakage_free_20261212/subset_refit_ari.csv,ari
+A,2,MiniBatch 100k,10,ARI,0.7419511684489959,results/adac/week1_leakage_free_20261212/subset_refit_ari.csv,ari
+A,2,MiniBatch 100k,11,ARI,0.7055671526989112,results/adac/week1_leakage_free_20261212/subset_refit_ari.csv,ari
+A,2,MiniBatch 100k,12,ARI,0.951189235522694,results/adac/week1_leakage_free_20261212/subset_refit_ari.csv,ari
+A,2,MiniBatch 100k,13,ARI,0.8585791006504204,results/adac/week1_leakage_free_20261212/subset_refit_ari.csv,ari
+A,2,MiniBatch 100k,14,ARI,0.6358754514532665,results/adac/week1_leakage_free_20261212/subset_refit_ari.csv,ari
+A,2,MiniBatch 100k,15,ARI,0.6875327590500181,results/adac/week1_leakage_free_20261212/subset_refit_ari.csv,ari
+A,2,MiniBatch 100k,16,ARI,0.6205470852402252,results/adac/week1_leakage_free_20261212/subset_refit_ari.csv,ari
+A,2,MiniBatch 100k,17,ARI,0.5645407307516271,results/adac/week1_leakage_free_20261212/subset_refit_ari.csv,ari
+A,2,MiniBatch 100k,18,ARI,0.8633260129834956,results/adac/week1_leakage_free_20261212/subset_refit_ari.csv,ari
+A,2,MiniBatch 100k,19,ARI,0.7153136731617394,results/adac/week1_leakage_free_20261212/subset_refit_ari.csv,ari
+A,2,MiniBatch 100k,20,ARI,0.560285262493128,results/adac/week1_leakage_free_20261212/subset_refit_ari.csv,ari
+A,2,MiniBatch 100k,21,ARI,0.7880223719221721,results/adac/week1_leakage_free_20261212/subset_refit_ari.csv,ari
+A,2,MiniBatch 100k,22,ARI,0.7165951966001263,results/adac/week1_leakage_free_20261212/subset_refit_ari.csv,ari
+A,2,MiniBatch 100k,23,ARI,0.6617800471279587,results/adac/week1_leakage_free_20261212/subset_refit_ari.csv,ari
+A,2,MiniBatch 100k,24,ARI,0.6075970118007885,results/adac/week1_leakage_free_20261212/subset_refit_ari.csv,ari
+A,2,MiniBatch 100k,25,ARI,0.1508240532119777,results/adac/week1_leakage_free_20261212/subset_refit_ari.csv,ari
+A,2,MiniBatch 100k,26,ARI,0.605815098623588,results/adac/week1_leakage_free_20261212/subset_refit_ari.csv,ari
+A,2,MiniBatch 100k,27,ARI,0.7284520422327908,results/adac/week1_leakage_free_20261212/subset_refit_ari.csv,ari
+A,2,MiniBatch 100k,28,ARI,0.5406329019719494,results/adac/week1_leakage_free_20261212/subset_refit_ari.csv,ari
+A,2,MiniBatch 100k,29,ARI,0.7193165302728413,results/adac/week1_leakage_free_20261212/subset_refit_ari.csv,ari
+A,2,MiniBatch 80%,0,ARI,0.7204238165542162,results/adac/week1_leakage_free_20261212/subset_refit_ari.csv,ari
+A,2,MiniBatch 80%,1,ARI,0.7013861503284344,results/adac/week1_leakage_free_20261212/subset_refit_ari.csv,ari
+A,2,MiniBatch 80%,2,ARI,0.695734128708828,results/adac/week1_leakage_free_20261212/subset_refit_ari.csv,ari
+A,2,MiniBatch 80%,3,ARI,0.6511766289876039,results/adac/week1_leakage_free_20261212/subset_refit_ari.csv,ari
+A,2,MiniBatch 80%,4,ARI,0.8436021530795663,results/adac/week1_leakage_free_20261212/subset_refit_ari.csv,ari
+A,2,MiniBatch 80%,5,ARI,0.6930191796913758,results/adac/week1_leakage_free_20261212/subset_refit_ari.csv,ari
+A,2,MiniBatch 80%,6,ARI,0.5137802367165613,results/adac/week1_leakage_free_20261212/subset_refit_ari.csv,ari
+A,2,MiniBatch 80%,7,ARI,0.1943202859713924,results/adac/week1_leakage_free_20261212/subset_refit_ari.csv,ari
+A,2,MiniBatch 80%,8,ARI,0.598776338788644,results/adac/week1_leakage_free_20261212/subset_refit_ari.csv,ari
+A,2,MiniBatch 80%,9,ARI,0.6830725426417392,results/adac/week1_leakage_free_20261212/subset_refit_ari.csv,ari
+A,2,MiniBatch 80%,10,ARI,0.6198513227442629,results/adac/week1_leakage_free_20261212/subset_refit_ari.csv,ari
+A,2,MiniBatch 80%,11,ARI,0.8313327033650085,results/adac/week1_leakage_free_20261212/subset_refit_ari.csv,ari
+A,2,MiniBatch 80%,12,ARI,0.6208723702387594,results/adac/week1_leakage_free_20261212/subset_refit_ari.csv,ari
+A,2,MiniBatch 80%,13,ARI,0.7095604026350841,results/adac/week1_leakage_free_20261212/subset_refit_ari.csv,ari
+A,2,MiniBatch 80%,14,ARI,0.6917087594161399,results/adac/week1_leakage_free_20261212/subset_refit_ari.csv,ari
+A,2,MiniBatch 80%,15,ARI,0.6921135946489106,results/adac/week1_leakage_free_20261212/subset_refit_ari.csv,ari
+A,2,MiniBatch 80%,16,ARI,0.6665663997992574,results/adac/week1_leakage_free_20261212/subset_refit_ari.csv,ari
+A,2,MiniBatch 80%,17,ARI,0.8233638308291366,results/adac/week1_leakage_free_20261212/subset_refit_ari.csv,ari
+A,2,MiniBatch 80%,18,ARI,0.6519766335158024,results/adac/week1_leakage_free_20261212/subset_refit_ari.csv,ari
+A,2,MiniBatch 80%,19,ARI,0.9124128987209864,results/adac/week1_leakage_free_20261212/subset_refit_ari.csv,ari
+A,2,Lloyd 100k,0/492,ARI,0.986194130492356,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_lloyd_reference
+A,2,Lloyd 100k,0/493,ARI,0.9862970145397936,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_lloyd_reference
+A,2,Lloyd 100k,0/494,ARI,0.9866654955890306,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_lloyd_reference
+A,2,Lloyd 100k,1/492,ARI,0.9865969878344388,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_lloyd_reference
+A,2,Lloyd 100k,1/493,ARI,0.9859280728615828,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_lloyd_reference
+A,2,Lloyd 100k,1/494,ARI,0.9878067240484278,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_lloyd_reference
+A,2,Lloyd 100k,2/492,ARI,0.9963012447432926,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_lloyd_reference
+A,2,Lloyd 100k,2/493,ARI,0.9975016280017288,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_lloyd_reference
+A,2,Lloyd 100k,2/494,ARI,0.9957177523139564,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_lloyd_reference
+A,2,Lloyd 100k,3/492,ARI,0.986803037916132,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_lloyd_reference
+A,2,Lloyd 100k,3/493,ARI,0.9884064230896008,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_lloyd_reference
+A,2,Lloyd 100k,3/494,ARI,0.988710024632622,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_lloyd_reference
+A,2,Lloyd 100k,4/492,ARI,0.9803412660871332,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_lloyd_reference
+A,2,Lloyd 100k,4/493,ARI,0.9811262217544228,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_lloyd_reference
+A,2,Lloyd 100k,4/494,ARI,0.9807087616115598,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_lloyd_reference
+A,2,Lloyd 100k,5/492,ARI,0.9868335374237996,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_lloyd_reference
+A,2,Lloyd 100k,5/493,ARI,0.98678342412959,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_lloyd_reference
+A,2,Lloyd 100k,5/494,ARI,0.987957507071096,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_lloyd_reference
+A,2,Lloyd 100k,6/492,ARI,0.9914276139172074,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_lloyd_reference
+A,2,Lloyd 100k,6/493,ARI,0.991375386889904,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_lloyd_reference
+A,2,Lloyd 100k,6/494,ARI,0.9912904988715484,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_lloyd_reference
+A,2,Lloyd 100k,7/492,ARI,0.9877962181606248,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_lloyd_reference
+A,2,Lloyd 100k,7/493,ARI,0.9899486875984412,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_lloyd_reference
+A,2,Lloyd 100k,7/494,ARI,0.9868472934525504,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_lloyd_reference
+A,2,Lloyd 100k,8/492,ARI,0.987970916064478,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_lloyd_reference
+A,2,Lloyd 100k,8/493,ARI,0.987881053511786,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_lloyd_reference
+A,2,Lloyd 100k,8/494,ARI,0.988254880748595,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_lloyd_reference
+A,2,Lloyd 100k,9/492,ARI,0.98423394741431,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_lloyd_reference
+A,2,Lloyd 100k,9/493,ARI,0.984688967564421,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_lloyd_reference
+A,2,Lloyd 100k,9/494,ARI,0.9848368620802164,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_lloyd_reference
+A,2,Lloyd 100k,10/492,ARI,0.9917641038957754,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_lloyd_reference
+A,2,Lloyd 100k,10/493,ARI,0.9912565077593006,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_lloyd_reference
+A,2,Lloyd 100k,10/494,ARI,0.9920964489433612,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_lloyd_reference
+A,2,Lloyd 100k,11/492,ARI,0.9953770322071278,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_lloyd_reference
+A,2,Lloyd 100k,11/493,ARI,0.9953246576585136,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_lloyd_reference
+A,2,Lloyd 100k,11/494,ARI,0.9953878971926972,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_lloyd_reference
+A,2,Lloyd 100k,12/492,ARI,0.9799830839948948,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_lloyd_reference
+A,2,Lloyd 100k,12/493,ARI,0.9801303283332804,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_lloyd_reference
+A,2,Lloyd 100k,12/494,ARI,0.9791971418923844,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_lloyd_reference
+A,2,Lloyd 100k,13/492,ARI,0.994369046507691,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_lloyd_reference
+A,2,Lloyd 100k,13/493,ARI,0.996485887422148,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_lloyd_reference
+A,2,Lloyd 100k,13/494,ARI,0.996485887422148,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_lloyd_reference
+A,2,Lloyd 100k,14/492,ARI,0.997025526589872,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_lloyd_reference
+A,2,Lloyd 100k,14/493,ARI,0.9969512389184072,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_lloyd_reference
+A,2,Lloyd 100k,14/494,ARI,0.9970889230919328,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_lloyd_reference
+A,2,Lloyd 100k,15/492,ARI,0.9876168651696304,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_lloyd_reference
+A,2,Lloyd 100k,15/493,ARI,0.9874740838604537,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_lloyd_reference
+A,2,Lloyd 100k,15/494,ARI,0.9897769659775456,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_lloyd_reference
+A,2,Lloyd 100k,16/492,ARI,0.9766418487808628,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_lloyd_reference
+A,2,Lloyd 100k,16/493,ARI,0.978789505254711,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_lloyd_reference
+A,2,Lloyd 100k,16/494,ARI,0.9759736986824056,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_lloyd_reference
+A,2,Lloyd 100k,17/492,ARI,0.9893158187866848,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_lloyd_reference
+A,2,Lloyd 100k,17/493,ARI,0.9893896813140244,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_lloyd_reference
+A,2,Lloyd 100k,17/494,ARI,0.9892419600695136,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_lloyd_reference
+A,2,Lloyd 100k,18/492,ARI,0.9949710404118558,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_lloyd_reference
+A,2,Lloyd 100k,18/493,ARI,0.9951247338814432,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_lloyd_reference
+A,2,Lloyd 100k,18/494,ARI,0.994069206138132,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_lloyd_reference
+A,2,Lloyd 100k,19/492,ARI,0.995674651089134,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_lloyd_reference
+A,2,Lloyd 100k,19/493,ARI,0.9954253883416668,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_lloyd_reference
+A,2,Lloyd 100k,19/494,ARI,0.9955738662077686,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_lloyd_reference
+A,2,Lloyd 100k,20/492,ARI,0.9858113862267662,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_lloyd_reference
+A,2,Lloyd 100k,20/493,ARI,0.9860121624068467,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_lloyd_reference
+A,2,Lloyd 100k,20/494,ARI,0.9861936966489466,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_lloyd_reference
+A,2,Lloyd 100k,21/492,ARI,0.9895854109306166,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_lloyd_reference
+A,2,Lloyd 100k,21/493,ARI,0.9891368928306536,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_lloyd_reference
+A,2,Lloyd 100k,21/494,ARI,0.9891131056874592,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_lloyd_reference
+A,2,Lloyd 100k,22/492,ARI,0.9938626632733376,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_lloyd_reference
+A,2,Lloyd 100k,22/493,ARI,0.9938627520191288,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_lloyd_reference
+A,2,Lloyd 100k,22/494,ARI,0.9936401257884449,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_lloyd_reference
+A,2,Lloyd 100k,23/492,ARI,0.990169771064791,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_lloyd_reference
+A,2,Lloyd 100k,23/493,ARI,0.987754141518156,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_lloyd_reference
+A,2,Lloyd 100k,23/494,ARI,0.9889329172799532,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_lloyd_reference
+A,2,Lloyd 100k,24/492,ARI,0.9963430986257564,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_lloyd_reference
+A,2,Lloyd 100k,24/493,ARI,0.9951440703899596,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_lloyd_reference
+A,2,Lloyd 100k,24/494,ARI,0.9953059420861692,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_lloyd_reference
+A,2,Lloyd 100k,25/492,ARI,0.9858775743302036,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_lloyd_reference
+A,2,Lloyd 100k,25/493,ARI,0.9842685067588364,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_lloyd_reference
+A,2,Lloyd 100k,25/494,ARI,0.9858775743302036,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_lloyd_reference
+A,2,Lloyd 100k,26/492,ARI,0.9884688258352332,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_lloyd_reference
+A,2,Lloyd 100k,26/493,ARI,0.9873002317968828,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_lloyd_reference
+A,2,Lloyd 100k,26/494,ARI,0.987078845215855,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_lloyd_reference
+A,2,Lloyd 100k,27/492,ARI,0.9868816254714692,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_lloyd_reference
+A,2,Lloyd 100k,27/493,ARI,0.9887747330263496,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_lloyd_reference
+A,2,Lloyd 100k,27/494,ARI,0.98730579174093,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_lloyd_reference
+A,2,Lloyd 100k,28/492,ARI,0.9845738348380418,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_lloyd_reference
+A,2,Lloyd 100k,28/493,ARI,0.9845738348380418,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_lloyd_reference
+A,2,Lloyd 100k,28/494,ARI,0.984426107219634,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_lloyd_reference
+A,2,Lloyd 100k,29/492,ARI,0.9913009268169068,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_lloyd_reference
+A,2,Lloyd 100k,29/493,ARI,0.9900385909149682,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_lloyd_reference
+A,2,Lloyd 100k,29/494,ARI,0.9899144883007313,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_lloyd_reference
+A,3,Feature family removed,activity_level,ARI,0.3926562488883242,results/year_end_2022_count_cohort/annual/k3_feature_holdout_sensitivity.csv,ari_vs_full_k3
+A,3,Feature family removed,persistence_concentration,ARI,0.3574159148531575,results/year_end_2022_count_cohort/annual/k3_feature_holdout_sensitivity.csv,ari_vs_full_k3
+A,3,Feature family removed,directionality,ARI,0.7111750521980726,results/year_end_2022_count_cohort/annual/k3_feature_holdout_sensitivity.csv,ari_vs_full_k3
+A,4,MiniBatch vs Lloyd,0/492,ARI,0.8658670320974613,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_minibatch_vs_lloyd
+A,4,MiniBatch vs Lloyd,0/493,ARI,0.8660044751679238,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_minibatch_vs_lloyd
+A,4,MiniBatch vs Lloyd,0/494,ARI,0.8663408083734232,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_minibatch_vs_lloyd
+A,4,MiniBatch vs Lloyd,1/492,ARI,0.8041711477874364,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_minibatch_vs_lloyd
+A,4,MiniBatch vs Lloyd,1/493,ARI,0.8040779048924704,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_minibatch_vs_lloyd
+A,4,MiniBatch vs Lloyd,1/494,ARI,0.804874243972784,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_minibatch_vs_lloyd
+A,4,MiniBatch vs Lloyd,2/492,ARI,0.9773422380862417,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_minibatch_vs_lloyd
+A,4,MiniBatch vs Lloyd,2/493,ARI,0.9786453841964474,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_minibatch_vs_lloyd
+A,4,MiniBatch vs Lloyd,2/494,ARI,0.976743338164156,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_minibatch_vs_lloyd
+A,4,MiniBatch vs Lloyd,3/492,ARI,0.9534329345585982,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_minibatch_vs_lloyd
+A,4,MiniBatch vs Lloyd,3/493,ARI,0.9550256825411372,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_minibatch_vs_lloyd
+A,4,MiniBatch vs Lloyd,3/494,ARI,0.9541890970791786,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_minibatch_vs_lloyd
+A,4,MiniBatch vs Lloyd,4/492,ARI,0.7572998869889462,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_minibatch_vs_lloyd
+A,4,MiniBatch vs Lloyd,4/493,ARI,0.7566447373699945,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_minibatch_vs_lloyd
+A,4,MiniBatch vs Lloyd,4/494,ARI,0.7569914202083964,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_minibatch_vs_lloyd
+A,4,MiniBatch vs Lloyd,5/492,ARI,0.8381658133521478,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_minibatch_vs_lloyd
+A,4,MiniBatch vs Lloyd,5/493,ARI,0.8380760068005279,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_minibatch_vs_lloyd
+A,4,MiniBatch vs Lloyd,5/494,ARI,0.8394383718650814,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_minibatch_vs_lloyd
+A,4,MiniBatch vs Lloyd,6/492,ARI,0.9182212338255415,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_minibatch_vs_lloyd
+A,4,MiniBatch vs Lloyd,6/493,ARI,0.9182688188334622,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_minibatch_vs_lloyd
+A,4,MiniBatch vs Lloyd,6/494,ARI,0.918353878091195,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_minibatch_vs_lloyd
+A,4,MiniBatch vs Lloyd,7/492,ARI,0.9637971843038544,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_minibatch_vs_lloyd
+A,4,MiniBatch vs Lloyd,7/493,ARI,0.96387399866672,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_minibatch_vs_lloyd
+A,4,MiniBatch vs Lloyd,7/494,ARI,0.963343276259554,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_minibatch_vs_lloyd
+A,4,MiniBatch vs Lloyd,8/492,ARI,0.9395921278647116,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_minibatch_vs_lloyd
+A,4,MiniBatch vs Lloyd,8/493,ARI,0.9392468738870958,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_minibatch_vs_lloyd
+A,4,MiniBatch vs Lloyd,8/494,ARI,0.939859645618228,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_minibatch_vs_lloyd
+A,4,MiniBatch vs Lloyd,9/492,ARI,0.828420308485276,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_minibatch_vs_lloyd
+A,4,MiniBatch vs Lloyd,9/493,ARI,0.8301432193136642,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_minibatch_vs_lloyd
+A,4,MiniBatch vs Lloyd,9/494,ARI,0.8305386371766846,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_minibatch_vs_lloyd
+A,4,MiniBatch vs Lloyd,10/492,ARI,0.8277410505359257,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_minibatch_vs_lloyd
+A,4,MiniBatch vs Lloyd,10/493,ARI,0.8283282653866424,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_minibatch_vs_lloyd
+A,4,MiniBatch vs Lloyd,10/494,ARI,0.8274254481933913,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_minibatch_vs_lloyd
+A,4,MiniBatch vs Lloyd,11/492,ARI,0.9432613515821732,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_minibatch_vs_lloyd
+A,4,MiniBatch vs Lloyd,11/493,ARI,0.9434592679209426,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_minibatch_vs_lloyd
+A,4,MiniBatch vs Lloyd,11/494,ARI,0.943252054471967,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_minibatch_vs_lloyd
+A,4,MiniBatch vs Lloyd,12/492,ARI,0.6315677413959812,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_minibatch_vs_lloyd
+A,4,MiniBatch vs Lloyd,12/493,ARI,0.63145701426005,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_minibatch_vs_lloyd
+A,4,MiniBatch vs Lloyd,12/494,ARI,0.6318085083296913,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_minibatch_vs_lloyd
+A,4,MiniBatch vs Lloyd,13/492,ARI,0.7011359143215089,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_minibatch_vs_lloyd
+A,4,MiniBatch vs Lloyd,13/493,ARI,0.7040063996427554,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_minibatch_vs_lloyd
+A,4,MiniBatch vs Lloyd,13/494,ARI,0.7040063996427554,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_minibatch_vs_lloyd
+A,4,MiniBatch vs Lloyd,14/492,ARI,0.9711233760171314,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_minibatch_vs_lloyd
+A,4,MiniBatch vs Lloyd,14/493,ARI,0.9710493034829788,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_minibatch_vs_lloyd
+A,4,MiniBatch vs Lloyd,14/494,ARI,0.9710609290836626,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_minibatch_vs_lloyd
+A,4,MiniBatch vs Lloyd,15/492,ARI,0.9402469754462572,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_minibatch_vs_lloyd
+A,4,MiniBatch vs Lloyd,15/493,ARI,0.9412135979018929,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_minibatch_vs_lloyd
+A,4,MiniBatch vs Lloyd,15/494,ARI,0.9423773636317422,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_minibatch_vs_lloyd
+A,4,MiniBatch vs Lloyd,16/492,ARI,0.9159265775937572,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_minibatch_vs_lloyd
+A,4,MiniBatch vs Lloyd,16/493,ARI,0.91387649473823,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_minibatch_vs_lloyd
+A,4,MiniBatch vs Lloyd,16/494,ARI,0.9166146623229876,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_minibatch_vs_lloyd
+A,4,MiniBatch vs Lloyd,17/492,ARI,0.8632123386908327,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_minibatch_vs_lloyd
+A,4,MiniBatch vs Lloyd,17/493,ARI,0.8632811474290151,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_minibatch_vs_lloyd
+A,4,MiniBatch vs Lloyd,17/494,ARI,0.8631435340943138,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_minibatch_vs_lloyd
+A,4,MiniBatch vs Lloyd,18/492,ARI,0.7258427317393343,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_minibatch_vs_lloyd
+A,4,MiniBatch vs Lloyd,18/493,ARI,0.7240571484434098,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_minibatch_vs_lloyd
+A,4,MiniBatch vs Lloyd,18/494,ARI,0.7232990747878637,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_minibatch_vs_lloyd
+A,4,MiniBatch vs Lloyd,19/492,ARI,0.931797594686828,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_minibatch_vs_lloyd
+A,4,MiniBatch vs Lloyd,19/493,ARI,0.9300881459761168,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_minibatch_vs_lloyd
+A,4,MiniBatch vs Lloyd,19/494,ARI,0.9303729013528228,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_minibatch_vs_lloyd
+A,4,MiniBatch vs Lloyd,20/492,ARI,0.8022198199986406,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_minibatch_vs_lloyd
+A,4,MiniBatch vs Lloyd,20/493,ARI,0.8021970784076513,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_minibatch_vs_lloyd
+A,4,MiniBatch vs Lloyd,20/494,ARI,0.8019286583687437,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_minibatch_vs_lloyd
+A,4,MiniBatch vs Lloyd,21/492,ARI,0.8320777919473263,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_minibatch_vs_lloyd
+A,4,MiniBatch vs Lloyd,21/493,ARI,0.832668935121704,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_minibatch_vs_lloyd
+A,4,MiniBatch vs Lloyd,21/494,ARI,0.8326459451121055,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_minibatch_vs_lloyd
+A,4,MiniBatch vs Lloyd,22/492,ARI,0.9303989697747496,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_minibatch_vs_lloyd
+A,4,MiniBatch vs Lloyd,22/493,ARI,0.9308297509572968,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_minibatch_vs_lloyd
+A,4,MiniBatch vs Lloyd,22/494,ARI,0.930040064345478,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_minibatch_vs_lloyd
+A,4,MiniBatch vs Lloyd,23/492,ARI,0.9892198328866264,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_minibatch_vs_lloyd
+A,4,MiniBatch vs Lloyd,23/493,ARI,0.9886491315692888,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_minibatch_vs_lloyd
+A,4,MiniBatch vs Lloyd,23/494,ARI,0.9895920733539496,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_minibatch_vs_lloyd
+A,4,MiniBatch vs Lloyd,24/492,ARI,0.933157473905483,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_minibatch_vs_lloyd
+A,4,MiniBatch vs Lloyd,24/493,ARI,0.9343585916448522,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_minibatch_vs_lloyd
+A,4,MiniBatch vs Lloyd,24/494,ARI,0.9337692471555796,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_minibatch_vs_lloyd
+A,4,MiniBatch vs Lloyd,25/492,ARI,0.1649355222779586,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_minibatch_vs_lloyd
+A,4,MiniBatch vs Lloyd,25/493,ARI,0.1646636058140606,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_minibatch_vs_lloyd
+A,4,MiniBatch vs Lloyd,25/494,ARI,0.1649074655660463,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_minibatch_vs_lloyd
+A,4,MiniBatch vs Lloyd,26/492,ARI,0.922436663617918,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_minibatch_vs_lloyd
+A,4,MiniBatch vs Lloyd,26/493,ARI,0.9213055590363562,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_minibatch_vs_lloyd
+A,4,MiniBatch vs Lloyd,26/494,ARI,0.9210913808030844,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_minibatch_vs_lloyd
+A,4,MiniBatch vs Lloyd,27/492,ARI,0.9115185484253584,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_minibatch_vs_lloyd
+A,4,MiniBatch vs Lloyd,27/493,ARI,0.913812852846934,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_minibatch_vs_lloyd
+A,4,MiniBatch vs Lloyd,27/494,ARI,0.9125387682730028,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_minibatch_vs_lloyd
+A,4,MiniBatch vs Lloyd,28/492,ARI,0.7762697747823387,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_minibatch_vs_lloyd
+A,4,MiniBatch vs Lloyd,28/493,ARI,0.7762697747823387,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_minibatch_vs_lloyd
+A,4,MiniBatch vs Lloyd,28/494,ARI,0.7763942123675462,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_minibatch_vs_lloyd
+A,4,MiniBatch vs Lloyd,29/492,ARI,0.8803135007454876,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_minibatch_vs_lloyd
+A,4,MiniBatch vs Lloyd,29/493,ARI,0.8782273905636158,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_minibatch_vs_lloyd
+A,4,MiniBatch vs Lloyd,29/494,ARI,0.8785305523380318,results/adac/k3_lloyd_20261215/comparison_runs.csv,ari_minibatch_vs_lloyd
+B,2,MiniBatch bootstrap,74110.0/0.0/0.0,Jaccard,0.7601330713206633,results/adac/week3_lloyd_matched/all_paired_jaccard.csv,minibatch_jaccard
+B,2,MiniBatch bootstrap,74110.0/1.0/2.0,Jaccard,0.8193911413905579,results/adac/week3_lloyd_matched/all_paired_jaccard.csv,minibatch_jaccard
+B,2,MiniBatch bootstrap,74110.0/2.0/1.0,Jaccard,0.8770137294598167,results/adac/week3_lloyd_matched/all_paired_jaccard.csv,minibatch_jaccard
+B,2,MiniBatch bootstrap,74111.0/0.0/1.0,Jaccard,0.47590137540488436,results/adac/week3_lloyd_matched/all_paired_jaccard.csv,minibatch_jaccard
+B,2,MiniBatch bootstrap,74111.0/1.0/0.0,Jaccard,0.6427648366276744,results/adac/week3_lloyd_matched/all_paired_jaccard.csv,minibatch_jaccard
+B,2,MiniBatch bootstrap,74111.0/2.0/2.0,Jaccard,0.4298356463133233,results/adac/week3_lloyd_matched/all_paired_jaccard.csv,minibatch_jaccard
+B,2,MiniBatch bootstrap,74112.0/0.0/2.0,Jaccard,0.9085383423873779,results/adac/week3_lloyd_matched/all_paired_jaccard.csv,minibatch_jaccard
+B,2,MiniBatch bootstrap,74112.0/1.0/0.0,Jaccard,0.8451252799498787,results/adac/week3_lloyd_matched/all_paired_jaccard.csv,minibatch_jaccard
+B,2,MiniBatch bootstrap,74112.0/2.0/1.0,Jaccard,0.8103187919757547,results/adac/week3_lloyd_matched/all_paired_jaccard.csv,minibatch_jaccard
+B,2,Lloyd bootstrap,74110.0/0.0/0.0,Jaccard,0.991192040186933,results/adac/week3_lloyd_matched/all_paired_jaccard.csv,lloyd_jaccard
+B,2,Lloyd bootstrap,74110.0/1.0/2.0,Jaccard,0.9835479934961205,results/adac/week3_lloyd_matched/all_paired_jaccard.csv,lloyd_jaccard
+B,2,Lloyd bootstrap,74110.0/2.0/1.0,Jaccard,0.9963722324856353,results/adac/week3_lloyd_matched/all_paired_jaccard.csv,lloyd_jaccard
+B,2,Lloyd bootstrap,74111.0/0.0/1.0,Jaccard,0.9954423477690212,results/adac/week3_lloyd_matched/all_paired_jaccard.csv,lloyd_jaccard
+B,2,Lloyd bootstrap,74111.0/1.0/0.0,Jaccard,0.9873804792496194,results/adac/week3_lloyd_matched/all_paired_jaccard.csv,lloyd_jaccard
+B,2,Lloyd bootstrap,74111.0/2.0/2.0,Jaccard,0.9862196629959769,results/adac/week3_lloyd_matched/all_paired_jaccard.csv,lloyd_jaccard
+B,2,Lloyd bootstrap,74112.0/0.0/2.0,Jaccard,0.9961416425304569,results/adac/week3_lloyd_matched/all_paired_jaccard.csv,lloyd_jaccard
+B,2,Lloyd bootstrap,74112.0/1.0/0.0,Jaccard,0.9854502704649265,results/adac/week3_lloyd_matched/all_paired_jaccard.csv,lloyd_jaccard
+B,2,Lloyd bootstrap,74112.0/2.0/1.0,Jaccard,0.989627461627633,results/adac/week3_lloyd_matched/all_paired_jaccard.csv,lloyd_jaccard
